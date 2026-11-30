@@ -5,9 +5,9 @@
 <meta name="author" content="DPCproducciones">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>DPCproducciones TecnicoAV | Audiovisual Technology - Web & Android Apps</title>
-<meta name="description" content="Professional audiovisual technology, sound, video, lighting, broadcast systems, multimedia production training, AV maintenance, web design & Android app development.">
-<meta name="keywords" content="DPCproducciones TecnicoAV audiovisual multimedia technician, video image audio sound lighting broadcast, web design & Android apps">
+<title>DPCproducciones | Audiovisual Technology, Web & Android Apps, Creative Design</title>
+<meta name="description" content="Explore DPCproducciones: professional audiovisual services and training, web and Android app development, electronics projects, and original creative designs.">
+<meta name="keywords" content="Audiovisual technology, sound, video, lighting, broadcast, technical training, Android apps, web development, original designs, graphic art, T-shirts, online store">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://dpcproducciones.github.io/">
@@ -18,8 +18,8 @@
 <link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/">
 
 <!-- Open Graph -->
-<meta property="og:title" content="DPCproducciones TecnicoAV | Audiovisual Technology - Web & Android Apps">
-<meta property="og:description" content="Professional audiovisual technology, sound, video, lighting, broadcast systems, multimedia production training, AV maintenance, web design & Android app development.">
+<meta property="og:title" content="DPCproducciones | Audiovisual Technology, Web & Android Apps, Creative Design">
+<meta property="og:description" content="Discover professional audiovisual technology, web and Android applications, electronics projects, technical training and original creative designs from DPCproducciones.">
 <meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -30,355 +30,549 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DPCproducciones TecnicoAV | Audiovisual Technology - Web & Android Apps">
-<meta name="twitter:description" content="Professional audiovisual technology, sound, video, lighting, broadcast systems, multimedia production training, AV maintenance, web design & Android app development.">
+<meta name="twitter:title" content="DPCproducciones | Audiovisual Technology, Web & Android Apps, Creative Design">
+<meta name="twitter:description" content="Audiovisual technology, web and Android development, electronics, technical training and original creative designs.">
 <meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 
 <link rel="icon" href="img/favicon.jpg">
 
 <link rel="stylesheet" href="css/dpcproduccionesgithub.css">
 <style type="text/css">
-#TecnicoAV_LogoCircle{
- width:220px;
- border-radius:50%;
- transition:0.2s;
-}
-#TecnicoAV_LogoCircle:hover{
- transform:translateY(-3px);
-}
-#TecnicoAV_Logo {
- width:210px;
- padding:5px;
- transition:0.2s;
- border:1px solid rgba(255,255,255,0.5);
- border-radius:5px;
-}
-
-
 /* INDEX HERO */
-.index-hero-section{
-	padding:20px;
-	background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_00.jpg');
-	background-size:cover; background-position:center;
-	border-radius:0 0 20px 20px;
-	overflow:hidden;
-	color:white;
+.index-hero{
+	padding: 20px;
+	background:
+		linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.8)),
+		url('img/Index_Hero.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 0 0 20px 20px;
+	overflow: hidden;
 }
-.index-hero-section h2{
-	font-size:48px;
+.icon-big{
+	font-size:42px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #B8D8F5,
+		0 0 7px #B8D8F5,
+		0 0 14px rgba(33,150,243,0.55);
+}
+.index-hero h1{
+	font-size:50px;
 	line-height:1.3;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #B8D8F5,
+		0 0 7px #B8D8F5,
+		0 0 14px #B8D8F5;
+		0 0 22px rgba(33,150,243,0.55);
+}
+.index-hero > p{
+	font-size:20px;
+	line-height:1.5;
+	color:#eee;
+}
+.index-hr{
+	width:100%;
+	margin:40px auto;
+	border:none;
+	height:2px;
+	background:linear-gradient(to right, transparent, #aaa, transparent);
 }
 
 /* GRID - CARD */
 .index-grid{
-	display:grid;
-	grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-	gap:30px;
+	width: 100%;
+	margin: 25px auto 0;
+	display: grid;
+	gap: 25px;
+	align-items: stretch;
+}
+/* INDEX HERO - 3 MAIN AREAS */
+.index-hero .index-grid {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .index-card{
-	background:rgba(255,255,255,0.1);
-	backdrop-filter:blur(10px);
-	-webkit-backdrop-filter:blur(10px);
-	padding:25px 20px;
-	transition:0.2s;
-	border-top:4px solid #aaa;
-	border-radius:20px;
-	line-height:1.5;
+	background: rgba(35,31,32,0.55);
+	padding: 25px 20px;
+	border: 1px solid rgba(255,255,255,0.12);
+	border-top: 4px solid #aaa;
+	border-radius: 16px;
+	line-height: 1.5;
+	transition: 0.2s;
 }
 .index-card:hover{
-	transform:translateY(-8px);
-	background:rgba(255,255,255,0.15);
+	transform: translateY(-5px);
+	background: rgba(35,31,32,0.75);
+	box-shadow: 0 8px 22px rgba(0,0,0,0.4);
 }
-.index-card h3{
-	font-size:26px;
+.index-card h2,
+.index-card h3 {
+	margin: 10px 0 18px;
+	font-size: 24px;
+	line-height: 1.3;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #B8D8F5,
+		0 0 7px #B8D8F5,
+		0 0 14px rgba(33,150,243,0.55);
 }
-.index-hero-text{
-	font-size:20px;
-	line-height:1.5;
-	max-width:800px;
-	margin:auto;
-	padding:5px;
-	color:#ddd;
+.index-card p{
+	color:#eee;
 }
-/* MOBILE HERO */
+.index-card small {
+	display: block;
+	margin: 15px auto 0;
+	color: #bbb;
+	font-size: 16px;
+	line-height: 1.5;
+}
+/* Compact mobile buttons */
 .mobile-buttons{display:none;}
+.mobile-btn.blue{background:#2196F3;}
+.mobile-btn.green{background:#3DDC84;}
+.mobile-btn.yellow{background:#FFC107;}
+.mobile-buttons a{
+		display:block;
+		padding:16px 20px;
+		border-radius:12px;
+		text-decoration:none;
+		color:white;
+		font-weight:bold;
+		transition:0.2s;
+	}
+	.mobile-buttons a:hover{
+		transform:translateY(-3px);
+	}
+/* MOBILE HERO */
 @media(max-width:768px){
-	.index-hero-section h2{
-		font-size:36px;
-		line-height:1.3;
+	.index-hero .index-grid{display:none;}/* Hide large cards on mobile */
+	.index-hero {
+		background:
+			linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+			url('img/Index_Hero_.jpg');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
 	}
-	.index-hero-text{
-		font-size:18px;
-	}
-	/* Hide large cards on mobile */
-	.index-grid{display:none;}
-	/* Compact mobile buttons */
+	.index-hero h1{font-size:36px;}
+	.index-hero-text{font-size:18px;}
 	.mobile-buttons{
 		display:flex;
 		flex-direction:column;
 		gap:15px;
 		max-width:320px;
+		margin:auto;
 	}
-	.mobile-buttons a{
-		display:block;
-		padding:16px 20px;
-		border-radius:12px;
-		text-decoration:none;
+}
+
+/* SERVICES SECTION */
+.index-services{
+	margin-top:40px;
+	padding:20px;
+	background:linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+		url('img/Index_Services.jpg');
+	background-size:cover; background-position:center;
+	background-repeat:no-repeat;
+	border-radius:20px;
+	overflow:hidden;
+}
+/* PROFESSIONAL SERVICES - 4 CATEGORIES */
+.index-services .index-grid {
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.index-services h2{
+	font-size:40px;
+	margin-bottom:20px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #B8D8F5,
+		0 0 7px #B8D8F5,
+		0 0 14px rgba(33,150,243,0.55);
+}
+.index-services p{
+	line-height:1.5;
+	color:#ddd;
+}
+.index-services > p{
+	font-size:20px;
+	line-height:1.7;
+}
+.index-services-contact {
+	margin: 30px 0 10px;
+}
+/* MOBILE */
+@media (max-width: 1050px) {
+	.index-services .index-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+@media(max-width:768px){
+	.index-services{
+		background:linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.65)),
+			url('img/Index_Services_.jpg');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+	}
+	.index-services h2{font-size:30px;}
+	.index-services-text{
+		margin:auto;
 		font-size:18px;
-		font-weight:bold;
-		transition:0.2s;
 	}
-	.mobile-buttons a:hover{
-		transform:translateY(-2px);
-	}
-	.mobile-btn-av{
-		background:#2196F3;
-		color:#111;
-	}
-	.mobile-btn-apps{
-		background:#3DDC84;
-		color:#111;
+}
+@media (max-width: 650px) {
+	.index-services .index-grid {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
 
 /* TECNICOAV STRIP */
-.index-tecnicoav-section{
+.index-tecnicoav{
+	margin-top:40px;
+	padding:40px 20px 0px 20px;
+	border-radius:20px;
 	display:flex;
 	flex-wrap:wrap;
 	align-items:center;
 	justify-content:center;
 	gap:50px;
-	padding:40px 20px;
-	background:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)),
+	background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
 		url('img/Background_WaveForm.jpg');
 	background-size:cover; background-position:center;
-	color:white;
-	border-radius:20px;
+	background-repeat:no-repeat;
 	overflow:hidden;
 }
 .index-tecnicoav-content{
 	max-width:700px;
 }
-.index-tecnicoav-content h3{
-	font-size:38px;
-	margin-bottom:20px;
+#TecnicoAV_LogoCircle{
+	width:220px;
+	border-radius:50%;
+	transition:0.2s;
+	box-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #2196F3,
+		0 0 7px #2196F3,
+		0 0 14px #2196F3,
+		0 0 22px rgba(33,150,243,0.65);
+}
+#TecnicoAV_Logo{
+	width:210px;
+	padding:5px;
+	transition:0.2s;
+	border:1px solid rgba(255,255,255,0.5);
+	border-radius:5px;
+	box-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #2196F3,
+		0 0 7px #2196F3,
+		0 0 14px rgba(33,150,243,0.65);
+}
+#TecnicoAV_LogoCircle:hover, #TecnicoAV_Logo:hover{
+	transform:translateY(-3px);
+	
+}
+.index-tecnicoav-content h2{
+	font-size:40px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #2196F3,
+		0 0 7px #2196F3,
+		0 0 14px #2196F3,
+		0 0 22px rgba(33,150,243,0.65);
 }
 .index-tecnicoav-content p{
-	font-size:19px;
+	font-size:20px;
 	line-height:1.8;
 	color:#ddd;
 }
 /* MOBILE */
 @media(max-width:768px){
-	.index-tecnicoav-section{
-		padding:50px 20px;
+	.index-tecnicoav{
+		padding:50px 20px 0px, 0px;
 		gap: 0px;
 	}
-	.index-tecnicoav-content h3{
-		font-size:30px;
-	}
-	.index-tecnicoav-content p{
-		font-size:18px;
-	}
+	#TecnicoAV_LogoCircle{width:180px;}
+	#TecnicoAV_Logo{width:180px;}
+	.index-tecnicoav-content h2{font-size:30px;}
+	.index-tecnicoav-content p{font-size:18px;}
 }
 
-/* SERVICES SECTION */
-.index-services-section{
+/* APPS SECTION */
+.index-apps {
 	margin-top:40px;
-	padding:20px;
+	padding:25px 20px;
 	background:
-	linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_ImagenSonido.jpg');
+		linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.9)),
+		url('img/Apps_Hero_DPC.jpg');
 	background-size:cover;
 	background-position:center;
+	background-repeat:no-repeat;
 	border-radius:20px;
-	color:white;
+	overflow:hidden;
 }
-.index-services-section h3{
+.index-apps h2 {
 	font-size:40px;
-	margin-bottom:20px;
+	margin:20px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #3DDC84,
+		 0 0 7px #3DDC84,
+		 0 0 14px rgba(61,220,132,0.65);
 }
-.index-services-text{
-	max-width:850px;
-	margin:0 auto 50px auto;
+.index-apps > p {
+	margin:0 auto 30px;
 	font-size:20px;
-	line-height:1.7;
+	line-height:1.5;
 	color:#ddd;
 }
-.index-service-card{
-	background:rgba(255,255,255,0.08);
-	backdrop-filter:blur(10px);
-	-webkit-backdrop-filter:blur(10px);
-	padding:30px 25px;
-	transition:0.25s;
-	border-top:4px solid #aaa;
-	border-radius:18px;
+/* APPS GRID - INDEPENDENT FROM OTHER INDEX GRIDS */
+.index-apps-grid {
+	display:grid;
+	grid-template-columns:repeat(3,minmax(0,1fr));
+	gap:25px;
+	width:100%;
+	margin:0 auto;
+	align-items:stretch;
 }
-.index-service-card:hover{
-	transform:translateY(-6px);
-	background:rgba(255,255,255,0.12);
+.index-apps-card {
+	padding:25px 20px;
+	background:rgba(35,31,32,0.5);
+	border:1px solid rgba(255,255,255,0.1);
+	border-top:4px solid #3DDC84;
+	border-radius:16px;
+	line-height:1.5;
+	transition:0.2s;
 }
-.icon-big{
-	font-size:42px;
-	margin-bottom:15px;
+.index-apps-card:hover {
+	transform:translateY(-5px);
+	background:rgba(35,31,32,0.75);
+	border-color:rgba(61,220,132,0.4);
+	box-shadow:0 8px 22px rgba(0,0,0,0.4);
 }
-.index-service-card h4{
+.index-apps-card h3 {
 	font-size:22px;
-	margin-bottom:15px;
+	line-height:1.3;
+	margin:5px 0 18px;
 }
-.index-service-card p{
+.index-apps-card p {
 	font-size:16px;
 	line-height:1.7;
 	color:#ddd;
 }
-/* MOBILE */
-@media(max-width:768px){
-	.index-services-section{
-		padding:50px 20px;
+/* COMPACT MOBILE APPS CONTENT */
+.index-apps-mobile {
+	display:none;
+	margin:0 auto;
+}
+.index-apps-mobile .apps-mobile-icons {
+	font-size:40px;
+	margin:0 0 15px;
+}
+.index-apps-mobile p {
+	font-size:17px;
+	line-height:1.6;
+	color:#ddd;
+}
+
+/* GOOGLE PLAY BANNER */
+.googleplay-banner {
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+	align-items:center;
+	gap:25px;
+	margin-top:30px;
+	padding:20px;
+	background:rgba(35,31,32,0.65);
+	border:1px solid rgba(255,255,255,0.12);
+	border-radius:18px;
+	box-shadow:0 4px 15px rgba(0,0,0,0.25);
+}
+.googleplay-banner h3 {
+	font-size:24px;
+	margin:0 0 10px;
+}
+.googleplay-banner p {
+	margin:0;
+	line-height:1.5;
+	color:#ddd;
+}
+.googleplay-btn {
+	transition:0.2s;
+}
+.googleplay-btn:hover {
+	transform:translateY(-3px);
+}
+.googleplay-btn img {
+	display:block;
+	width:200px;
+}
+
+/* TABLET */
+@media(max-width:950px) {
+	.index-apps-grid {
+		grid-template-columns:repeat(2,minmax(0,1fr));
 	}
-	.index-services-section h3{
+}
+/* MOBILE */
+@media(max-width:768px) {
+	.index-apps {
+		background:
+			linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+			url('img/Apps_Hero_DPC_.jpg');
+		background-size:cover;
+		background-position:center;
+		background-repeat:no-repeat;
+	}
+	.index-apps h2 {
 		font-size:30px;
 	}
-	.index-services-text{
+	.index-apps > p {
 		font-size:18px;
+		margin-bottom:25px;
 	}
-	.index-service-card h4{
+	.index-apps-grid {
+		display:none;
+	}
+	.index-apps-mobile {
+		display:block;
+	}
+	.googleplay-banner {
+		flex-direction:column;
+		gap:15px;
+		padding:20px 15px;
+	}
+	.googleplay-banner h3 {
 		font-size:20px;
 	}
-	.index-service-card p{
-		font-size:15px;
+	.googleplay-btn {
+		margin-top:5px;
 	}
 }
 
-/* APPS SECTION */
-.index-apps-section{
-	padding: 20px;
-	background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_LogoBig.jpg');
+/* DESIGN SECTION */
+.index-design{
+	margin-top:40px;
+	padding:20px;
+	background:linear-gradient(rgba(0,0,0,0.88), rgba(0,0,0,0.9)),
+		url('img/Index_Design_Background.jpg');
 	background-size:cover; background-position:center;
+	background-repeat:no-repeat;
 	border-radius:20px;
 	overflow:hidden;
-	color:white;
 }
-.index-apps-section h3{
+.index-design h2{
 	font-size:40px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #FFC107,
+		 0 0 7px #FFC107,
+		 0 0 14px rgba(255,193,7,0.65);
 }
-.index-apps-section h4{
-	font-size:22px;
-}
-.index-apps-section a{
-	color:#111;
-}
-.index-apps-text{
+.index-design-text{
 	font-size:20px;
 	line-height: 1.5;
 	color:#ddd;
 }
-.index-apps-cards{
-	background:rgba(255,255,255,0.1);
+.index-design-grid{
+	display:grid;
+	grid-template-columns:repeat(6,1fr);
+	gap:20px;
+}
+.index-design-card{
+	padding:20px 10px;
+	background:rgba(255,255,255,0.05);
 	border:1px solid rgba(255,255,255,0.15);
 	border-radius:10px;
 }
 /* MOBILE */
 @media(max-width:768px){
-	.index-apps-section h3{
-		font-size:28px;
+	.index-design{
+		background:linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.9)),
+			url('img/Design_Background.jpg');
+		background-size:cover; background-position:center;
+		background-repeat:no-repeat;
 	}
-	.index-apps-text{
-		font-size:18px;
-	}
-}
-
-/* PLAY BANNER */
-.googleplay-banner{
-	color:white;
-	padding: 10px;
-	display:flex;
-	flex-wrap:wrap;
-	justify-content:center;
-	align-items:center;
-	gap:30px;
-	background:rgba(255,255,255,0.08);
-	backdrop-filter:blur(10px);
-	-webkit-backdrop-filter:blur(10px);
-	border:1px solid rgba(255,255,255,0.1);
-	border-radius:18px;
-}
-.googleplay-banner h3{
-	font-size:24px;
-}
-.googleplay-banner p{
-	color:#ddd;
-	line-height:1.5;
-}
-.googleplay-btn{
-	transition:0.2s;
-}
-.googleplay-btn:hover{
-	transform:translateY(-3px);
-}
-/* MOBILE */
-@media(max-width:768px){
-	.googleplay-banner{
-		justify-content:center;
-	}
-	.googleplay-banner h3{
-		font-size:20px;
-	}
-	.googleplay-banner p{
-		margin: 0 auto 0 auto;
-		padding: 0 auto 20px auto;
-	}
-	.googleplay-btn{
-		margin-bottom: 20px;
+	.index-design h2{font-size:30px;}
+	.index-design-text{font-size:18px;}
+	.index-design-grid{
+		grid-template-columns:repeat(2,1fr);
+		gap:10px;
+		margin:25px auto;
 	}
 }
 
-/* BLOG SECTION */
-.blog-section{
-	padding: 20px 20px 40px 20px;
-	background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_LogoInfor.jpg');
-	background-size:cover; background-position:center;
-	border-radius:20px;
-	color: white;
-}
-.blog-section h3{
-	font-size:24px;
-}
-.blog-section p{
-	font-size:18px;
-	max-width:700px;
-	margin:auto;
-	line-height:1.5;
-	color:#ddd;
-}
-/* MOBILE */
-@media(max-width:768px){
-	.blog-section h3{
-		font-size:24px;
-	}
-	.blog-section p{
-		font-size:17px;
-	}
-}
 
 /* CATEGORY COLORS */
-.sound{
+.index-card.blue{
 	border-top-color:#2196F3;
 }
-.video{
+.index-card.green{
+	border-top-color:#3DDC84;
+}
+.index-card.yellow{
 	border-top-color:#FFC107;
 }
-.lighting{
-	border-top-color:#F44336;
+.index-card.orange {
+	border-top-color: #FF9800;
 }
-.network{
+.index-card.purple{
 	border-top-color:#9C27B0;
 }
-.apps{
-	border-top-color:#3DDC84;
+
+.button.blue{
+	background:#2196F3;
+}
+.button.blue:hover{
+	background:#1976D2;
+}
+.button.green{
+	background:#3DDC84;
+}
+.button.green:hover{
+	background:#2FC46F;
+}
+.button.yellow{
+	background:#FFC107;
+}
+.button.yellow:hover{
+	background:#FFD54F;
+}
+.button.red{
+	background:#F44336;
+}
+.button.red:hover{
+	background:#D1372C;
 }
 </style>
 </head>
@@ -392,118 +586,134 @@
 	</div><!--/lang-->
 
 	<header>
-		<h1 class="seo-title">DPCproducciones TecnicoAV | Audiovisual technology, image sound lighting, and Android apps</h1>
-		<img src="img/DPCproducciones_Logo.png" alt="DPCproducciones logo" width="220px">
+		<img src="img/DPC_250x80.png" alt="DPCproducciones logo" width="180px">
 		<nav>
 			<a href="#" style="color:#777;">Home</a>
 			<a href="tecnicoav.html">TecnicoAV</a>
 			<a href="apps.html">Apps</a>
+			<a href="design.html">Designs</a>
 			<a href="privacy.html">Privacy</a>
 			<a href="contact.html">Contact</a>
 		</nav>
 	</header>
 
 	<main>
-	<section class="index-hero-section">
-		<h2>Professional Audiovisual Technology<br> & Web Android Apps</h2>
+	<section class="index-hero">
+		<h1>Technological Creativity<br>& Digital Solutions</h1>
 		<div class="index-grid">
-			<!-- TecnicoAV -->
-			<div class="index-card sound">
+			<!-- TECNICOAV -->
+			<div class="index-card blue">
 				<div class="icon-big">🎬</div>
-				<h3>Audiovisual Technology</h3>
+				<h2>Audiovisual Technology</h2>
 				<p>Professional tutorials and technical documentation covering audio and video systems, lighting, mixing consoles, microphones, loudspeakers, camera operation, streaming and recording technologies.</p>
-				<a class="button tecnicoav" href="tecnicoav.html">🎧 TecnicoAV</a>
+				<p><a class="button blue" href="tecnicoav.html">🎥 TecnicoAV</a></p>
 			</div>
-			<!-- Apps -->
-			<div class="index-card apps">
+			<!-- APPS -->
+			<div class="index-card green">
 				<div class="icon-big">💻</div>
-				<h3>Web & Android Apps</h3>
-				<p>Websites and Android applications developed using HTML, CSS, JavaScript, Java, PHP, C/C++, C#, SQL, Arduino, Android Studio, Unity3D, Premiere, After Effects, jQuery.</p>
-				<a class="button appweb" href="apps.html">📱 Web & Apps</a>
+				<h2>Web & Android Apps</h2>
+				<p>Websites and Android applications developed using HTML, CSS, JavaScript, Java, PHP, C/C++, C#, SQL, jQuery, Arduino, Unity3D, Android Studio, Photoshop, Premiere, After Effects.</p>
+				<p><a class="button green" href="apps.html">📱 Web & Apps</a></p>
+			</div>
+			<!-- DESIGN & STORE -->
+			<div class="index-card yellow">
+				<div class="icon-big">🎨</div>
+				<h2>Design & Store</h2>
+				<p>Original artwork, creative illustrations and exclusive collection designs available on T-shirts and hoodies, apparel, accessories and other products through selected online marketplaces.</p>
+				<p><a class="button yellow" href="design.html">🛒 Explore Store</a></p>
 			</div>
 		</div><!--/index-grid-->
 		
 		<!-- MOBILE HERO BUTTONS -->
 		<div class="mobile-buttons">
-			<p><a class="mobile-btn-av" href="tecnicoav.html">🎬 TecnicoAV Tutorials</a></p>
-			<p><a class="mobile-btn-apps" href="apps.html">📱 Web & Android Apps</a></p>
+			<p><a class="mobile-btn blue" href="tecnicoav.html">🎬 TecnicoAV Tutorials</a></p>
+			<p><a class="mobile-btn green" href="apps.html">💻 Web & Android Apps</a></p>
+			<p><a class="mobile-btn yellow" href="design.html">👕 Design & Store</a></p>
 		</div>
 		
-		<br><br><p class="index-hero-text">Professional tutorials, technical documentation and real-world expertise in audio, video, lighting, broadcast systems, live events and multimedia production.</p><br>
-	</section>
-	<br><br>
-	
-	<!-- TECNICOAV -->
-	<section class="index-tecnicoav-section">
-			<p><a href="tecnicoav.html"><img id="TecnicoAV_LogoCircle" src="img/TecnicoAV_LogoCircle.jpg" alt="Link to TecnicoAV, circle logo"></a></p>
-			<div class="index-tecnicoav-content">
-				<h3>🎬 TecnicoAV Professional Training</h3>
-				<p>Learn professional audiovisual technology through practical tutorials covering audio and video systems, lighting, photography, streaming, live events, television, radio broadcasting and AV maintenance.</p>
-				<p><a class="button" href="tecnicoav.html"><img id="TecnicoAV_Logo" src="img/TecnicoAV_Logo.jpg" alt="Link button to TecnicoAV"></a></p>
-			</div>
+		<br><br><p>Professional audiovisual technology, software development, and creative artwork design.</p><br>
 	</section>
 	
 	<!-- PROFESSIONAL SERVICES -->
-	<section class="index-services-section">
-		<h3>👨‍💼 Professional Services</h3>
-		<p class="index-services-text">Professional audiovisual technician, multimedia creator and software developer available for audiovisual productions, software projects, technical consulting and educational initiatives.</p>
+	<section class="index-services">
+		<h2>👨‍💼 Professional Services</h2>
+		<p>Professional audiovisual services, software development, electronics and technical training. Combining practical experience, technical knowledge and creative problem-solving to support audiovisual productions, digital projects and educational initiatives.</p>
 		<div class="index-grid">
 			<!-- AUDIOVISUAL -->
-			<div class="index-service-card sound">
+			<div class="index-card blue">
 				<div class="icon-big">🎥</div>
-				<h4>Audiovisual Technician</h4>
-				<p>Professional experience in television and radio environments, live events, conferences, theatre productions and multimedia projects, including camera operation, audio systems, lighting, photography and broadcast technologies.</p>
-				<p style="font-size:14px;color:#666">Video Sound Broadcast Cameras Lighting</p>
+				<h3>Audiovisual Technology</h3>
+				<p>Professional experience in television, radio, broadcast facilities and live productions. Technical work involving sound systems, video equipment, cameras, lighting, recording, streaming and audiovisual installations for studios and events.</p>
+				<p><small>Audio · Video · Broadcast · Cameras · Lighting · Live Events</small></p>
 			</div>
 			<!-- DEVELOPMENT -->
-			<div class="index-service-card apps">
+			<div class="index-card green">
 				<div class="icon-big">💻</div>
-				<h4>Web & Android Development</h4>
-				<p>Development of websites, Android applications and multimedia projects. Experience with Photoshop, Premiere Pro, After Effects, Avid, Pro Tools, QLab, Unity3D, Cinema4D, Arduino, SQL databases.</p>
-				<p style="font-size:14px;color:#666">Web Android HTML CSS JS Java Unity3D</p>
+				<h3>Web & Software Development</h3>
+				<p>Development of websites, Android applications, interactive multimedia projects and digital tools. Working with technologies such as HTML, CSS, JavaScript, Java, PHP, SQL, Android Studio and Unity3D.</p>
+				<p><small>Web · Android · Java · JavaScript · PHP · SQL · Unity3D</small></p>
+			</div>
+			<!-- ELECTRONICS -->
+			<div class="index-card orange">
+				<div class="icon-big">🔌</div>
+				<h3>Electronics & Interactive Technology</h3>
+				<p>Electronic systems, Arduino-based projects, prototyping and interactive technology. Exploring hardware, sensors, microcontrollers and the integration of electronics with software and audiovisual applications.</p>
+				<p><small>Electronics · Arduino · Hardware · Prototyping · Robotics</small></p>
 			</div>
 			<!-- TRAINING -->
-			<div class="index-service-card network">
+			<div class="index-card purple">
 				<div class="icon-big">🎓</div>
-				<h4>Technical Training</h4>
-				<p>Certified audiovisual trainer providing technical courses, educational multimedia resources, documentation and personalized training materials tailored for both beginners and advanced users, online classes and tutoring.</p>
-				<p style="font-size:14px;color:#666">Audiovisual Training Courses Documentation</p>
-			</div><br><br>
-		</div><!--/index-grid-->
-		<p><a class="button contact" href="contact.html">📩 Contact for Projects & Collaborations</a></p><br>
+				<h3>Technical Training</h3>
+				<p>Technical courses, practical tutorials, educational resources and specialized documentation. Learning materials and personalized guidance for beginners, students and professionals developing their technical skills.</p>
+				<p><small>Technical Courses · Tutorials · Documentation · Learning</small></p>
+			</div>
+		</div><!-- /index-grid -->
+		<p class="index-services-contact">
+			<a class="button red" href="contact.html">📩 Contact for Projects & Collaborations</a>
+		</p>
 	</section>
-	<br><br>
+	
+	<!-- TECNICOAV -->
+	<section class="index-tecnicoav">
+		<p><a href="tecnicoav.html"><img id="TecnicoAV_LogoCircle" src="img/TecnicoAV_LogoCircle.jpg" alt="Link to TecnicoAV, circle logo"></a></p>
+		<div class="index-tecnicoav-content">
+			<h2>🎬 TecnicoAV Professional Training</h2>
+			<p>Learn professional audiovisual technology through practical tutorials covering audio and video systems, lighting, photography, streaming, live events, television & radio broadcasting, and AV maintenance.</p>
+			<p><a class="button" href="tecnicoav.html"><img id="TecnicoAV_Logo" src="img/TecnicoAV_Logo.jpg" alt="Link button to TecnicoAV"></a></p>
+		</div>
+	</section>
 	
 	<!-- APPS SECTION -->
-	<section class="index-apps-section"><br>
-		<h3>Discover our Android Apps</h3>
-		<p class="index-apps-text">Games, utilities, literature, music and educational applications available on Google Play.</p><br><br>
-			<div class="index-card apps">
-				<div class="index-grid">
-					<div class="index-apps-cards">
-						<h4>🎲 Games</h4>
-						<p>Fun games including puzzles, math games and classic gameplay experiences.</p>
-						<p><a class="button appweb" href="apps.html">🎮 Play Games</a></p><br>
-					</div>
-					<div class="index-apps-cards">
-						<h4>📚 Literature</h4>
-						<p>Public domain books by classic authors available in apps for Android devices.</p>
-						<p><a class="button appweb" href="apps.html">📜 Explore Books</a></p><br>
-					</div>
-					<div class="index-apps-cards">
-						<h4>🎨 Art & Music</h4>
-						<p>Drawing, painting, art galleries, music tools and creative educational apps.</p>
-						<p><a class="button appweb" href="apps.html">🎵 Discover Apps</a></p><br>
-					</div>
-				</div>
-		
-		<!-- MOBILE HERO BUTTONS -->
-		<div class="mobile-buttons">
-			<p style="font-size:40px;">🎲 📚 🎨</p>
-			<p style="color:white;">Fun puzzle and math games, public domain books, art galleries, music tools, drawing and painting.</p>
-			<a class="mobile-btn-apps" href="apps.html">📱 Android Apps</a>
+	<section class="index-apps">
+		<h2>📱 Discover our Android Apps</h2>
+		<p>Games, utilities, literature, music and educational applications available on Google Play.</p>
+		<!-- DESKTOP APPS GRID -->
+		<div class="index-apps-grid">
+			<div class="index-apps-card">
+				<h3>🎲 Games</h3>
+				<p>Fun games including puzzles, math games and classic gameplay experiences.</p>
+				<p><a class="button green" href="apps.html">🎮 Play Games</a></p>
+			</div>
+			<div class="index-apps-card">
+				<h3>📚 Literature</3>
+				<p>Public domain books by classic authors available in apps for Android devices.</p>
+				<p><a class="button green" href="apps.html">📜 Explore Books</a></p>
+			</div>
+			<div class="index-apps-card">
+				<h3>🎨 Art & Music</h3>
+				<p>Drawing, painting, art galleries, music tools and creative educational apps.</p>
+				<p><a class="button green" href="apps.html">🎵 Discover Apps</a></p>
+			</div>
 		</div>
-		</div><br>
+		
+		<!-- MOBILE APPS CONTENT -->
+		<div class="index-apps-mobile">
+			<div class="index-apps-card">
+				<p class="apps-mobile-icons">🎲 📚 🎨</p>
+				<p>Fun puzzle and math games, public domain books, art galleries, music tools, drawing and painting.</p>
+				<p><a class="button green" href="apps.html">📱 Android Apps</a></p>
+			</div>
+		</div>
 		
 		<!-- GOOGLE PLAY BANNER -->
 		<div class="googleplay-banner">
@@ -512,20 +722,56 @@
 				<p>Download our Android applications directly from the Google Play Store.</p>
 			</div>
 			<div class="googleplay-btn">
-				<p><a href="https://play.google.com/store/apps/dev?id=5913401738369811930" target="_blank" rel="noopener noreferrer">
-				<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/250px-Google_Play_Store_badge_EN.svg.png" width="200px" alt="Get them on Google Play"></a></p>
+				<a href="https://play.google.com/store/apps/dev?id=5913401738369811930" target="_blank" rel="noopener noreferrer">
+					<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/250px-Google_Play_Store_badge_EN.svg.png" alt="Get them on Google Play">
+				</a>
+			</div>
+		</div>
+	</section>
+	
+	<!-- DESIGN & STORE SECTION -->
+	<section class="index-design">
+		<h2>🎨 Design & Store</h2>
+		<p class="index-design-text">Discover original designs and creative collections inspired by aviation, motorsport, nature, fantasy, mythology and more themes.</p><br>
+		<div class="index-card yellow" style="background:linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.95)),url('img/Design_DPC.jpg');background-size:contain; background-position:top;">
+			<div class="index-design-grid">
+				<div class="index-design-card">
+					<p>Aviation</p>
+					<p style="font-size:32px;">✈️</p>
+				</div>
+				<div class="index-design-card">
+					<p>Motorsport</p>
+					<p style="font-size:40px;">🏎️</p>
+				</div>
+				<div class="index-design-card">
+					<p>Nature</p>
+					<p style="font-size:40px;">🦬</p>
+				</div>
+				<div class="index-design-card">
+					<p>Fantasy</p>
+					<p style="font-size:34px;">🧚</p>
+				</div>
+				<div class="index-design-card">
+					<p>Mythology</p>
+					<p style="font-size:34px;">🐲</p>
+				</div>
+				<div class="index-design-card">
+					<p>Jokes</p>
+					<p style="font-size:34px;">😂</p>
+				</div>
 			</div>
 		</div><br>
+		<p style="color:#ddd;line-height:1.5;">Unique artwork available on Amazon Merch, Spreadshirt, and other online marketplaces.</p>
+		<p><a class="button yellow" href="design.html">👕 Explore Store</a></p>
 	</section>
-	<hr class="hr">
+	<hr class="index-hr">
 	
 	<!-- BLOG SECTION -->
-	<section class="blog-section">
-		<h3>📰 Latest News & Updates</h3>
-		<p>Visit our Blogger website for updates, new projects, technical articles and app news.</p>
-		<br><br><p><a class="button blog" href="https://dpcproducciones.blogspot.com/" target="_blank" rel="noopener noreferrer">👉 Visit our Blog</a></p>
+	<section class="blog">
+		<h2>📰 News, Articles & Projects</h2>
+		<p>Read our news articles, creative ideas, design inspiration, new projects, and app updates.</p>
+		<p><a class="button red" href="https://dpcproducciones.blogspot.com/" target="_blank" rel="noopener noreferrer">👉 Visit our Blog for news and updates ↗</a></p>
 	</section>
-	<br><br>
 	</main>
 </div><!--/container-->
 
@@ -539,25 +785,13 @@
 </footer>
 
 <script type="text/javascript">
-/*document.querySelector(".back-to-top").style.display = "none";
-window.addEventListener("scroll",function(){
-	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
-	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
-	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
-	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
-	}else{document.querySelector(".back-to-top").style.display = "none";}
-});*/
-</script>
-<script>
-const backTop = document.querySelector(".back-to-top");
-const progressBar = document.getElementById("ProgressBar");
-backTop.style.display = "none";
+document.querySelector(".back-to-top").style.display = "none";
 window.addEventListener("scroll", () => {
 	requestAnimationFrame(() => {
 		const alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
-		const porcentaje = (window.scrollY / alturaTotal) * 100;
-		progressBar.style.background = `linear-gradient(to right,#bdbdbd ${porcentaje}%,transparent ${porcentaje}%)`;
-		backTop.style.display = window.scrollY > 250 ? "block" : "none";
+		let porcentaje = (window.scrollY / alturaTotal) * 100;
+		document.getElementById("ProgressBar").style.background = `linear-gradient(to right,#bdbdbd ${porcentaje}%,transparent ${porcentaje}%)`;
+		document.querySelector(".back-to-top").style.display = window.scrollY > 250 ? "block" : "none";
 	});
 }, { passive:true });
 </script>
