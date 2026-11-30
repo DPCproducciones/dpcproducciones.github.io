@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transmisión de vídeo y producción de IP | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Aprende sobre transmisión de video profesional y producción IP, incluyendo NDI, SMPTE ST 2110, flujos de trabajo de producción remota, producción en la nube y sistemas de transporte de video basados en IP.">
+<meta name="keywords" content="Transmisión de video, NDI, SMPTE, 2110, video IP, producción remota, producción en la nube, capacitación audiovisual para radiodifusión">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/10_streaming_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/10_streaming.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/10_streaming_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/10_streaming.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Transmisión de vídeo y producción de IP | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Explora la producción de vídeo moderna basada en IP, la tecnología NDI, el estándar SMPTE ST 2110, los flujos de trabajo remotos, la producción en la nube y los sistemas profesionales de transmisión.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/10_streaming_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Transmisión de vídeo y producción de IP | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Descubre la transmisión de vídeo profesional, NDI, SMPTE ST 2110, la producción remota, los flujos de trabajo en la nube y la tecnología de radiodifusión IP.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="10_streaming.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-tutorial-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<a href="00_video_es.html">Vídeo</a> >
+			<span>Streaming</span>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-tutorial-content">
+		<h1>🌐 Transmisión de Vídeo y Producción IP</h1>
+		<p>La transmisión de vídeo en streaming ha transformado la producción audiovisual al permitir la distribución de contenido a nivel mundial a través de redes de internet.</p>
+		<p>Los sistemas de producción modernos combinan cada vez más las tecnologías de radiodifusión tradicionales con redes IP, servicios en la nube y colaboración remota.</p>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>¿Qué es la Transmisión de Vídeo?</h2>
+			<p>La transmisión en directo es el proceso de transmitir vídeo y audio de forma continua a través de una red.</p>
+			<p>En lugar de descargar primero un archivo completo, los espectadores reciben y reproducen el contenido en tiempo real.</p>
+			<p>Las tecnologías de streaming se utilizan para el entretenimiento, la educación, la comunicación empresarial y los eventos en directo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Flujo de Trabajo en Streaming</h2>
+			<p style="margin-bottom:0;">Una cadena de transmisión típica incluye:</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Adquisición de vídeo</li>
+				<li>Adquisición de audio</li>
+				<li>Codificación</li>
+				<li>Transporte en red</li>
+				<li>Plataforma de streaming</li>
+				<li>Reproducción del visor</li>
+			</ul>
+			<p>Cada etapa influye en la calidad de la imagen, la latencia y la fiabilidad.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Codificación de Vídeo</h2>
+			<p>Antes de la transmisión, el vídeo debe comprimirse utilizando un códec.</p>
+			<p>La compresión reduce los requisitos de ancho de banda manteniendo una calidad de imagen aceptable.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>H.264 / AVC</li>
+				<li>H.265 / HEVC</li>
+				<li>AV1</li>
+				<li>VP9</li>
+			</ul>
+			<p>La elección del códec depende de los requisitos de calidad, la compatibilidad del hardware y el ancho de banda disponible.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Tasa de Bits</h2>
+			<p>La tasa de bits (bitrate) determina la cantidad de datos que se transmiten por segundo.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Mayor tasa de bits = mayor calidad de imagen</li>
+				<li>Mayor tasa de bits = mayor ancho de banda requerido</li>
+			</ul>
+			<p>Encontrar el equilibrio adecuado es una de las tareas más importantes en la producción de streaming.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Protocolos de Transmisión</h2>
+			<p>Los protocolos definen cómo se transportan los datos entre sistemas.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>RTMP</li>
+				<li>RTSP</li>
+				<li>HLS</li>
+				<li>MPEG-DASH</li>
+				<li>SRT</li>
+				<li>RIST</li>
+			</ul>
+			<p>Los diferentes protocolos priorizan la latencia, la fiabilidad o la compatibilidad.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Plataformas de Streaming</h2>
+			<p>Las plataformas de streaming reciben, procesan y distribuyen contenido a los espectadores.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>YouTube Live</li>
+				<li>Twitch</li>
+				<li>Facebook Live</li>
+				<li>LinkedIn Live</li>
+				<li>Plataformas CDN personalizadas</li>
+			</ul>
+			<p>Muchas plataformas generan automáticamente múltiples versiones de calidad para diferentes dispositivos.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Producción de Streaming en Directo</h2>
+			<p>La transmisión en directo suele utilizar varias cámaras, gráficos, mezcla de audio y conmutación en tiempo real.</p>
+			<p style="margin-bottom:0;">Las aplicaciones comunes incluyen:</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Conferencias</li>
+				<li>Conciertos</li>
+				<li>Eventos deportivos</li>
+				<li>Educación online</li>
+				<li>Comunicación corporativa</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Conmutadores de Vídeo</h2>
+			<p>Los conmutadores de vídeo permiten a los operadores seleccionar y combinar múltiples fuentes.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Cámaras</li>
+				<li>Computadoras</li>
+				<li>Sistemas gráficos</li>
+				<li>Transmisiones remotas</li>
+				<li>Servidores multimedia</li>
+			</ul>
+			<p>Los conmutadores son el punto de control central de muchas producciones en directo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Enrutadores y Gestión de Señales</h2>
+			<p>Las grandes producciones requieren sistemas de distribución de señales flexibles.</p>
+			<p>Los enrutadores y matrices de vídeo permiten enviar señales a diferentes destinos.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Salas de control</li>
+				<li>Sistemas de grabación</li>
+				<li>Sistemas de monitoreo</li>
+				<li>Codificadores de transmisión</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Vídeo sobre IP</h2>
+			<p>Modern facilities increasingly transport video using computer networks rather than dedicated video cables.</p>
+			<p>Este enfoque ofrece flexibilidad, escalabilidad y capacidades de acceso remoto.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Redes Ethernet</li>
+				<li>Conmutadores gestionados</li>
+				<li>Redundancia de red</li>
+				<li>Conectividad remota</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Tecnología NDI</h2>
+			<p>La interfaz NDI (Network Device Interface) permite transportar vídeo, audio y metadatos a través de redes IP estándar.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Flujos de trabajo de baja latencia</li>
+				<li>Producciones multicámara</li>
+				<li>Conexiones remotas</li>
+				<li>Integración de software</li>
+			</ul>
+			<p>El NDI se ha adoptado ampliamente en la educación, los eventos y la producción de transmisiones en directo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>SMPTE ST 2110</h2>
+			<p>SMPTE ST 2110 es un estándar de radiodifusión profesional para el transporte de flujos separados de vídeo, audio y metadatos a través de redes IP.</p>
+			<p>A diferencia de las infraestructuras SDI tradicionales, ST 2110 permite entornos de producción altamente flexibles.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Instalaciones de retransmisiones</li>
+				<li>Cadenas de televisión</li>
+				<li>Grandes centros de producción</li>
+				<li>Infraestructuras de próxima generación</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Producción Remota</h2>
+			<p>La producción remota permite que los equipos y los materiales funcionen desde diferentes ubicaciones.</p>
+			<p>Las señales de las cámaras se pueden transmitir a centros de producción centralizados a través de redes IP.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>retransmisiones deportivas</li>
+				<li>Recopilación de noticias</li>
+				<li>Eventos en vivo</li>
+				<li>Producciones internacionales</li>
+			</ul>
+			<p>Este enfoque reduce los costes de viaje y aumenta la flexibilidad operativa.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Producción en la Nube</h2>
+			<p>La producción en la nube utiliza servidores remotos para realizar tareas que tradicionalmente se gestionaban con hardware local.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Conectividad</li>
+				<li>Grabación</li>
+				<li>Generación de gráficos</li>
+				<li>Gestión de activos multimedia</li>
+				<li>Distribución</li>
+			</ul>
+			<p>Los flujos de trabajo en la nube son cada vez más comunes en la producción multimedia moderna.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Latencia</h2>
+			<p>La latencia es el retraso entre que ocurre un evento y el momento en que el espectador lo ve.</p>
+			<p>Las distintas aplicaciones requieren diferentes niveles de latencia.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Latencia ultrabaja</li>
+				<li>Latencia baja</li>
+				<li>Latencia de transmisión estándar</li>
+			</ul>
+			<p>Gestionar la latencia es fundamental para las producciones interactivas.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Futuro del Streaming</h2>
+			<p>La industria continúa avanzando hacia flujos de trabajo totalmente basados en IP, producción nativa en la nube e infraestructuras definidas por software.</p>
+			<p>La inteligencia artificial, la automatización y la virtualización se integran cada vez más en los sistemas de producción.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Aplicaciones Prácticas</h2>
+			<p>Las tecnologías de transmisión en directo son utilizadas por emisoras, instituciones educativas, empresas, creadores de contenido, lugares de culto, organizadores de conferencias y productores de eventos en directo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h3>⚠️ Error Común</h3>
+			<p>Muchos principiantes se centran únicamente en la velocidad de internet, cuando en realidad una transmisión exitosa depende por igual de la configuración de codificación, la calidad de la producción, la estabilidad de la red y el diseño del flujo de trabajo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-lesson-nav">
+			<a href="09_television_es.html">← Anterior</a>
+			<a href="11_stagelighting_es.html">Siguiente →</a>
+		</div>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sensores de Imagen y Formatos de Vídeo | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Aprende sobre sensores de imagen, tecnología CCD y CMOS, píxeles, tamaños de sensor, formatos de vídeo, frecuencias de fotogramas y sistemas de captura de imagen digital utilizados en la producción audiovisual profesional.">
+<meta name="keywords" content="Sensores de imagen, CCD, CMOS, píxeles, formatos de vídeo, HD, UHD, 4K, velocidades de fotogramas, relación de aspecto, cámaras digitales, tecnología audiovisual">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/05_imagesensors_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/05_imagesensors.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/05_imagesensors_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/05_imagesensors.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sensores de Imagen y Formatos de Vídeo | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Explora los sensores de imagen CCD y CMOS, la tecnología de píxeles, los tamaños de sensor, los formatos de vídeo y las frecuencias de fotogramas utilizados en cámaras digitales y en la producción de vídeo profesional.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/05_imagesensors_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sensores de Imagen y Formatos de Vídeo | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Comprende los sensores CCD y CMOS, la tecnología de píxeles, los tamaños de los sensores de imagen, los formatos de vídeo y las frecuencias de fotogramas en la imagen digital.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="05_imagesensors.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-tutorial-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<a href="00_video_es.html">Vídeo</a> >
+			<span>Sensores de imagen</span>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-tutorial-content">
+		<h1>📷 Sensores de imagen</h1>
+		<p>Los sensores de imagen son el corazón de las cámaras digitales modernas.</p>
+		<p>Convierten la luz en información electrónica que puede ser procesada, grabada y transmitida a través de sistemas audiovisuales profesionales.</p>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>¿Qué es un Sensor de Imagen?</h2>
+			<p>Un sensor de imagen es un dispositivo electrónico que convierte la luz en señales digitales.</p>
+			<p>En las cámaras digitales modernas, los sensores de imagen han sustituido a la película fotográfica.</p>
+			<p>Actualmente, la mayoría de las cámaras utilizan tecnologías CCD o CMOS.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Píxeles</h2>
+			<p>Un sensor de imagen contiene millones de pequeños elementos sensibles a la luz llamados píxeles.</p>
+			<p>Cada píxel mide la intensidad y el color de la luz incidente.</p>
+			<p>El número total de píxeles determina la resolución de la imagen.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Sensores CCD</h2>
+			<p>Los sensores CCD (dispositivo de carga acoplada) se utilizaban ampliamente en cámaras de televisión y radiodifusión profesionales.</p>
+			<p>Ofrecían una excelente calidad de imagen, bajo nivel de ruido y una reproducción cromática precisa.</p>
+			<p>Muchas cámaras de televisión clásicas utilizaban tres sensores CCD independientes.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Sensores CMOS</h2>
+			<p>Los sensores CMOS (semiconductor complementario de óxido metálico) dominan la tecnología de las cámaras modernas.</p>
+			<p>Ofrecen un menor consumo de energía, un procesamiento más rápido y costes de fabricación reducidos.</p>
+			<p>La mayoría de las cámaras, teléfonos inteligentes y sistemas de cine modernos utilizan sensores CMOS.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Tamaños de Sensores</h2>
+			<p>El tamaño del sensor influye notablemente en la calidad de la imagen y la profundidad de campo.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>1/3 de pulgada</li>
+				<li>1/2 de pulgada</li>
+				<li>Micro Cuatro Tercios</li>
+				<li>APS-C</li>
+				<li>Cuadro completo</li>
+				<li>Super 35</li>
+			</ul>
+			<p>Por lo general, los sensores más grandes ofrecen un mejor rendimiento en condiciones de poca luz y una menor profundidad de campo.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Rango Dinámico</h2>
+			<p>El rango dinámico describe la capacidad de un sensor para capturar detalles tanto en áreas claras como oscuras simultáneamente.</p>
+			<p>Un mayor rango dinámico mejora la calidad de la imagen en condiciones de iluminación difíciles.</p>
+			<p>Las cámaras de cine modernas ofrecen un rendimiento con un rango dinámico extremadamente amplio.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Obturador Rodante</h2>
+			<p>La mayoría de los sensores CMOS capturan imágenes línea por línea.</p>
+			<p>Este proceso puede generar distorsiones durante movimientos rápidos de la cámara o al grabar objetos en movimiento rápido.</p>
+			<p>Este efecto se conoce como obturador rodante.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Obturador Global</h2>
+			<p>Los sensores de obturador global capturan todos los píxeles simultáneamente.</p>
+			<p>Esto elimina las distorsiones por movimiento y mejora la precisión de la imagen.</p>
+			<p>Las cámaras profesionales de retransmisión y uso industrial suelen utilizar esta tecnología.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Resolución de Imagen</h2>
+			<p>La resolución indica el número de píxeles que contiene una imagen.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>SD</li>
+				<li>HD</li>
+				<li>Full HD</li>
+				<li>Ultra HD (UHD)</li>
+				<li>4K</li>
+				<li>8K</li>
+			</ul>
+			<p>Las resoluciones más altas proporcionan mayor detalle y flexibilidad durante la producción.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Relación de Aspecto</h2>
+			<p>La relación de aspecto describe la relación entre el ancho y la altura de una imagen.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>4:3</li>
+				<li>16:9</li>
+				<li>21:9</li>
+			</ul>
+			<p>En la producción de contenido para televisión, cine y plataformas online se utilizan diferentes relaciones de aspecto.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Velocidad de Fotogramas</h2>
+			<p>La velocidad de fotogramas define el número de imágenes que se muestran por segundo.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>24 fps</li>
+				<li>25 fps</li>
+				<li>30 fps</li>
+				<li>50 fps</li>
+				<li>60 fps</li>
+			</ul>
+			<p>Una mayor velocidad de fotogramas proporciona una reproducción de movimiento más fluida.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Estándares de Vídeo</h2>
+			<p>Los estándares de vídeo definen cómo se capturan, transmiten y muestran las imágenes.</p>
+			<p>Las producciones profesionales deben cumplir con estándares técnicos específicos para garantizar la compatibilidad.</p>
+			<p>Algunos ejemplos son los estándares de televisión HD, UHD y de difusión.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Aplicaciones Prácticas</h2>
+			<p>Comprender los sensores de imagen es fundamental para la fotografía, el cine, la televisión, la transmisión en directo, la producción en vivo y la creación de contenido moderno.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h3>⚠️ Error Común</h3>
+			<p>Muchos principiantes se centran únicamente en los megapíxeles, ignorando el tamaño del sensor, el rango dinámico y la calidad general de la imagen.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-lesson-nav">
+			<a href="04_optics_es.html">← Anterior</a>
+			<a href="06_videosignal_es.html">Siguiente →</a>
+		</div>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>

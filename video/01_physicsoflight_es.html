@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Física de la Luz | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Aprende los fundamentos de la física de la luz, la radiación electromagnética, la reflexión, la refracción, la formación de imágenes y la medición de la luz para aplicaciones audiovisuales profesionales.">
+<meta name="keywords" content="Física de la luz, óptica, reflexión, refracción, espectro electromagnético, formación de imágenes, iluminación, tecnología audiovisual, formación en vídeo">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/01_physicsoflight_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/01_physicsoflight.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/01_physicsoflight_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/01_physicsoflight.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Física de la Luz | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Comprende la física de la luz y sus aplicaciones en la fotografía, la producción de vídeo, la televisión, las cámaras, los objetivos y los sistemas de iluminación profesional.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/01_physicsoflight_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Física de la Luz | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Aprende cómo se comporta la luz y cómo sus propiedades físicas afectan a las cámaras, la formación de imágenes, la fotografía y la producción audiovisual profesional.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+#EM_Spectrum{
+	max-width:1280px;
+}
+#Prisma_LightSpectrum{
+	max-width: 400px;
+}
+#TypesReflection{
+	max-width: 600px;
+}
+#RefractionExample{
+	max-width: 300px;
+}
+#RefractionAngle{
+	max-width: 405px;
+}
+
+/* TECNICOAV TUTORIAL TABLE */
+.tecnicoav-tutorial-content-info-table {
+	width:100%;
+	max-width:1000px;
+	margin:25px auto;
+	overflow-x:auto;
+	border-radius:12px;
+	border-collapse:collapse;
+	background:rgba(35,31,32,0.85);
+	color:#eee;
+	font-size:16px;
+}
+.tecnicoav-tutorial-content-info-table th {
+	padding:12px 15px;
+	background:rgba(33,150,243,0.2);
+	color:#64B5F6;
+	border-bottom:2px solid rgba(33,150,243,0.5);
+	white-space:nowrap;
+}
+.tecnicoav-tutorial-content-info-table td {
+	padding:10px 15px;
+	border-bottom:1px solid rgba(255,255,255,0.12);
+}
+.tecnicoav-tutorial-content-info-table tbody tr:last-child td {
+	border-bottom:none;
+}
+.tecnicoav-tutorial-content-info-table tbody tr:hover {
+	background:rgba(255,255,255,0.06);
+}
+.tecnicoav-tutorial-content-info-table td:first-child {
+	text-align:left;
+	white-space:nowrap;
+}
+.tecnicoav-tutorial-content-info-table td:last-child {
+	font-family:monospace;
+	white-space:nowrap;
+}
+/* COLOR BOXES */
+.tecnicoav-tutorial-content-info-table-color {
+	display:inline-block;
+	width:22px;
+	height:22px;
+	margin-right:10px;
+	vertical-align:middle;
+	border:1px solid rgba(255,255,255,0.5);
+	border-radius:4px;
+	box-shadow:0 0 5px rgba(255,255,255,0.15);
+}
+/* MOBILE */
+@media(max-width:500px) {
+	.tecnicoav-tutorial-content-info-table {
+		font-size:14px;
+	}
+	.tecnicoav-tutorial-content-info-table th,
+	.tecnicoav-tutorial-content-info-table td {
+		padding:8px 8px;
+	}
+	.tecnicoav-tutorial-content-info-table-color {
+		width:18px;
+		height:18px;
+		margin-right:6px;
+	}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="01_physicsoflight.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-tutorial-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<a href="00_video_es.html">Vídeo</a> >
+			<span>Física de la Luz</span>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-tutorial-content">
+		<h1>💡 Física de la Luz</h1>
+		<p>La física de la luz es uno de los pilares fundamentales de la producción profesional de vídeo, fotografía, televisión y audiovisuales.</p>
+		<p>Comprender cómo se comporta la luz ayuda a los técnicos a trabajar con cámaras, lentes, sistemas de iluminación, sensores de imagen, proyectores, pantallas LED y equipos de transmisión.</p>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>¿Qué es la Luz?</h2>
+			<p>La luz es una forma de radiación electromagnética que puede ser detectada por el ojo humano.</p>
+			<p>A diferencia del sonido, la luz no requiere un medio físico y puede viajar a través del vacío.</p>
+			<p>En el vacío, la luz viaja a aproximadamente 300 millones de metros por segundo, lo que la convierte en uno de los fenómenos más rápidos de la naturaleza.</p>
+			<p>Cada imagen capturada por una cámara o vista por el ojo humano depende del comportamiento de la luz.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Espectro Electromagnético</h2>
+			<p>La luz visible es solo una pequeña porción del espectro electromagnético.</p>
+			<p><img id="EM_Spectrum" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Electromagnetic_spectrum%2C_NASA_illustration.jpg/1280px-Electromagnetic_spectrum%2C_NASA_illustration.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Espectro electromagnético"></p>
+			<p>[Ondas de Radio, Microondas, Radiación Infrarroja, Luz Visible, Radiación Ultravioleta, Rayos X, Rayos Gamma.]</p>
+			<p>El ojo humano solo puede detectar longitudes de onda comprendidas aproximadamente entre 380 nm y 750 nm.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Luz Visible y Color</h2>
+			<p>Las diferentes longitudes de onda de la luz visible se perciben como diferentes colores.</p>
+			<p><img id="Prisma_LightSpectrum" src="https://upload.wikimedia.org/wikipedia/commons/0/06/Prism_rainbow_schema.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Prisma con espectro de luz"></p>
+			
+			<table class="tecnicoav-tutorial-content-info-table">
+			<thead><tr><th>Color</th><th>Longitud de Onda (nm)</th><th>Valores RGB</th></tr></thead>
+			<tbody>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#7F00FF;"></span><strong>Violeta</strong></td>
+					<td>380–450</td>
+					<td>127, 0, 255</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#0000FF;"></span><strong>Azul</strong></td>
+					<td>450–485</td>
+					<td>0, 0, 255</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#00FFFF;"></span><strong>Cyan</strong></td>
+					<td>485–500</td>
+					<td>0, 255, 255</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#00FF00;"></span><strong>Verde</strong></td>
+					<td>500–565</td>
+					<td>0, 255, 0</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#FFFF00;"></span><strong>Amarillo</strong></td>
+					<td>565–590</td>
+					<td>255, 255, 0</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#FFA500;"></span><strong>Naranja</strong></td>
+					<td>590–625</td>
+					<td>255, 165, 0</td>
+				</tr>
+				<tr>
+					<td><span class="tecnicoav-tutorial-content-info-table-color" style="background:#FF0000;"></span><strong>Rojo</strong></td>
+					<td>625–750</td>
+					<td>255, 0, 0</td>
+				</tr>
+			</tbody>
+			</table>
+			<p>La combinación de estos colores constituye la base de los sistemas modernos de vídeo y fotografía.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Reflexión</h2>
+			<p>La mayoría de los objetos se hacen visibles porque reflejan la luz.</p>
+			<p><img id="TypesReflection" src="https://upload.wikimedia.org/wikipedia/commons/4/4b/MIT_4.492_Daylighting%2C_Fall_2004_-_Types_of_Reflection_-_4815499473.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Reflexión de la luz"></p>
+			<p>El ángulo de incidencia es igual al ángulo de reflexión.</p>
+			<p>La reflexión es esencial en la fotografía, la iluminación televisiva, la iluminación escénica y la composición de imágenes.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Refracción</h2>
+			<p>La refracción se produce cuando la luz pasa de un medio a otro y cambia de dirección.</p>
+			<p>
+				<img id="RefractionExample" src="https://upload.wikimedia.org/wikipedia/commons/7/74/Refracci%C3%B3n_de_un_l%C3%A1piz.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" alt="Ejemplo de refracción">
+				<img id="RefractionAngle" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Snells_law.svg/960px-Snells_law.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="Ángulo de refracción">
+			</p>
+			<p>Este principio permite que las lentes enfoquen la luz y creen imágenes dentro de las cámaras.</p>
+			<p>Todas las lentes fotográficas y de vídeo se basan en la refracción controlada.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Formación de Imágenes</h2>
+			<p>Una cámara capta la luz reflejada por los objetos y la enfoca sobre un sensor de imagen.</p>
+			<p>El sensor convierte la luz incidente en señales eléctricas que pueden ser procesadas, registradas y visualizadas.</p>
+			<p>Este proceso es la base de la fotografía, la televisión, el cine y la producción de vídeo digital.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Medición de la Luz</h2>
+			<p>Los sistemas audiovisuales profesionales requieren una medición precisa de la luz.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Lux (lx): iluminancia sobre una superficie.</li>
+				<li>Candela (cd): intensidad luminosa.</li>
+				<li>Lumen (lm): emisión total de luz visible.</li>
+			</ul>
+			<p>Los fotómetros se utilizan habitualmente en fotografía, cine, estudios de televisión y producciones teatrales.</p>
+			<p>Una correcta medición de la luz ayuda a mantener una calidad de imagen y una exposición uniformes.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Aplicaciones Prácticas</h2>
+			<p>Comprender la física de la luz es fundamental para la fotografía, la producción televisiva, la transmisión en directo, el cine, la iluminación escénica, las pantallas LED y los sistemas audiovisuales profesionales.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h3>⚠️ Error Común</h3>
+			<p>Muchos principiantes se centran en los ajustes de la cámara sin comprender cómo se comporta la luz. En realidad, la iluminación suele tener un mayor impacto en la calidad de la imagen que la propia cámara.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-lesson-nav">
+			<a href="00_video_es.html">← VÍDEO</a>
+			<a href="02_colortheory_es.html">Siguiente →</a>
+		</div>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>

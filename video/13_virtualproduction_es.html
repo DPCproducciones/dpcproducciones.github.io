@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Producción Virtual | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Aprende tecnologías de producción virtual, incluyendo LED volumes, renderizado en tiempo real, seguimiento de cámaras, flujos de trabajo en Unreal Engine y entornos virtuales para la producción cinematográfica y audiovisual.">
+<meta name="keywords" content="Producción virtual, LED volumes, Unreal Engine, seguimiento de cámara, XR, realidad extendida, en cámara, VFX, renderizado en tiempo real, transmisión de tecnología audiovisual">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/13_virtualproduction_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/13_virtualproduction.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/13_virtualproduction_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/13_virtualproduction.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Producción Virtual | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Explora los sistemas de producción virtual, los escenarios LED, los gráficos en tiempo real, el seguimiento de cámaras y la tecnología de Unreal Engine utilizados en la producción cinematográfica y audiovisual moderna.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/13_virtualproduction_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Producción Virtual | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Descubre los LED volumes, el renderizado en tiempo real, el seguimiento de cámara y los flujos de trabajo en Unreal Engine para la producción virtual.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="13_virtualproduction.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-tutorial-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<a href="00_video_es.html">Vídeo</a> >
+			<span>Producción Virtual</span>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-tutorial-content">
+		<h1>🎮 Producción Virtual</h1>
+		<p>La producción virtual combina técnicas cinematográficas tradicionales con gráficos por ordenador en tiempo real, pantallas LED, seguimiento de cámara y tecnologías de renderizado avanzadas.</p>
+		<p>Los flujos de trabajo de producción virtual modernos permiten a cineastas, emisoras y productores de eventos crear entornos inmersivos sin depender por completo de decorados físicos o pantallas verdes.</p>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>¿Qué es la Producción Virtual?</h2>
+			<p>La producción virtual es un método de producción en el que los entornos digitales interactúan con cámaras, intérpretes y decorados físicos en tiempo real.</p>
+			<p>En lugar de añadir los efectos visuales íntegramente durante la postproducción, muchos efectos se generan en directo durante el rodaje.</p>
+			<p>Este enfoque mejora el realismo, reduce el tiempo de postproducción y permite tomar decisiones creativas durante el rodaje.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>LED Volume</h2>
+			<p>Uno de los sistemas de producción virtual más comunes es el LED Volume.</p>
+			<p>Grandes pantallas y techos LED muestran fondos en tiempo real que responden al movimiento de la cámara.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Paneles LED de alto brillo</li>
+				<li>Videowalls curvos</li>
+				<li>Entornos inmersivos</li>
+				<li>Renderizado de escenas en tiempo real</li>
+				<li>Efectos visuales en la cámara</li>
+			</ul>
+			<p>En muchas producciones, los LED Volume sustituyen a los fondos tradicionales de croma.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Seguimiento de Cámara</h2>
+			<p>Los sistemas de seguimiento de cámara determinan la posición y orientación exactas de la cámara.</p>
+			<p>El motor de renderizado actualiza el entorno virtual en consecuencia, manteniendo una perspectiva y un paralaje realistas.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Sistemas de seguimiento óptico</li>
+				<li>Cámaras de seguimiento infrarrojo</li>
+				<li>Sistemas de seguimiento mecánico</li>
+				<li>Seguimiento basado en sensores</li>
+				<li>Soluciones de seguimiento híbridas</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Renderizado en Tiempo Real</h2>
+			<p>Los motores gráficos en tiempo real generan escenas fotorrealistas mientras se desarrolla la producción.</p>
+			<p>A diferencia de los flujos de trabajo CGI tradicionales, el renderizado se produce al instante.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Iluminación dinámica</li>
+				<li>Cámaras virtuales</li>
+				<li>Modificaciones de escena en vivo</li>
+				<li>Entornos interactivos</li>
+				<li>Reflejos y sombras en tiempo real</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Motor Unreal</h2>
+			<p>Unreal Engine se ha convertido en una de las plataformas más utilizadas para la producción virtual.</p>
+			<p>Sus capacidades de renderizado en tiempo real lo hacen idóneo para televisión, cine, publicidad, conciertos y eventos corporativos.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Renderizado fotorrealista</li>
+				<li>Programación visual de planos</li>
+				<li>Cámaras virtuales</li>
+				<li>Composición en vivo</li>
+				<li>Integración de gráficos en movimiento</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Realidad Extendida (XR)</h2>
+			<p>La producción virtual suele incorporar tecnologías XR.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Realidad virtual (VR)</li>
+				<li>Realidad aumentada (AR)</li>
+				<li>Realidad mixta (MR)</li>
+				<li>Realidad extendida (XR)</li>
+			</ul>
+			<p>Estos sistemas permiten que el contenido digital interactúe con el mundo físico en tiempo real.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Aplicaciones de Difusión</h2>
+			<p>Las emisoras utilizan cada vez más tecnologías de producción virtual para:</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Estudios de televisión virtuales</li>
+				<li>Presentaciones meteorológicas</li>
+				<li>Programas de noticias</li>
+				<li>Análisis deportivo</li>
+				<li>Cobertura electoral</li>
+				<li>Transmisiones corporativas</li>
+			</ul>
+			<p>Los platós virtuales reducen los costes de producción y ofrecen una mayor flexibilidad creativa.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Producción Cinematográfica y Comercial</h2>
+			<p>Los estudios cinematográficos utilizan la producción virtual para sustituir el rodaje en exteriores y mejorar la eficiencia de la producción.</p>
+			<p style="margin-bottom:0;">Los beneficios incluyen:</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Requisitos de viaje reducidos</li>
+				<li>Condiciones de iluminación consistentes</li>
+				<li>Programas de producción más rápidos</li>
+				<li>Retroalimentación creativa inmediata</li>
+				<li>Realismo visual mejorado</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Desafíos y Limitaciones</h2>
+			<p>A pesar de sus ventajas, la producción virtual presenta desafíos técnicos.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Altos costos de infraestructura</li>
+				<li>Sistemas de sincronización complejos</li>
+				<li>Grandes requisitos informáticos</li>
+				<li>Calibración de seguimiento</li>
+				<li>Gestión del color</li>
+				<li>Control de latencia</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Futuro de la Producción Virtual</h2>
+			<p>La producción virtual continúa evolucionando rápidamente gracias a los avances en la tecnología LED, el procesamiento gráfico, la renderización en la nube y la inteligencia artificial.</p>
+			<p>Se prevé que estas tecnologías se conviertan en herramientas estándar en la televisión, el cine, la transmisión en directo, los eventos en vivo y la producción multimedia.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-lesson-nav">
+			<a href="12_ledscreens_es.html">← Anterior</a>
+			<a href="14_visualstorytelling_es.html">Siguiente →</a>
+		</div>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>

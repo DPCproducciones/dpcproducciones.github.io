@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Control de Señal de Vídeo y Cámara | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Aprende los fundamentos de la señal de video, las cadenas de cámara, los sistemas CCU, el ajuste de niveles (shading), la exposición, el balance de blancos y el control profesional de cámaras en el ámbito de la radiodifusión y la producción televisiva.">
+<meta name="keywords" content="Señal de vídeo, CCU, sombreado, exposición, balance de blancos, balance de negros, iris, ganancia, obturador, velocidad, ND, filtros, transmisión, cámaras de televisión">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/06_videosignal_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/06_videosignal.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/06_videosignal_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/06_videosignal.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Control de Señal de Vídeo y Cámara | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Explora los sistemas profesionales de señal de video, las cadenas de cámaras para radiodifusión, el manejo de unidades de control de cámara (CCU), el ajuste de la imagen (shading), la exposición y el balance de blancos en la producción televisiva.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/06_videosignal_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Control de Señal de Vídeo y Cámara | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Aprende cómo funcionan las cámaras profesionales de televisión, incluyendo las señales de vídeo, los sistemas CCU, el ajuste de imagen (shading), la exposición y el balance de blancos.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="05_imagesensors.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<h1 class="seo-title">Formación Técnica Audiovisual: Control de Señal de Vídeo y Cámara</h1>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-tutorial-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<a href="00_video_es.html">Vídeo</a> >
+			<span>Señal de Vídeo</span>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-tutorial-content">
+		<h1>📺 Señal de Vídeo y Cámara</h1>
+		<p>Los sistemas de vídeo profesionales dependen de un procesamiento de señal preciso y de ajustes exactos de la cámara para lograr una calidad de imagen uniforme.</p>
+		<p>Comprender las señales de vídeo, las cadenas de cámaras y el control de imagen es esencial para la televisión, la producción en directo, la transmisión en streaming y las operaciones de difusión.</p>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>¿Qué es una Señal de Vídeo?</h2>
+			<p>Una señal de vídeo contiene la información necesaria para reproducir imágenes en movimiento en pantallas, monitores y sistemas de grabación.</p>
+			<p>Los sistemas de vídeo modernos transmiten información sobre brillo, color y sincronización a través de interfaces y redes digitales.</p>
+			<p>Las señales de vídeo pueden grabarse, procesarse, transmitirse y visualizarse en tiempo real.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Vídeo Analógico y Digital</h2>
+			<p>Los primeros sistemas de televisión utilizaban señales de vídeo analógicas.</p>
+			<p>Los sistemas audiovisuales modernos utilizan principalmente vídeo digital, lo que ofrece mayor calidad, fiabilidad y flexibilidad.</p>
+			<ul class="tecnicoav-tutorial-content-ul">
+				<li>Vídeo analógico</li>
+				<li>Vídeo digital</li>
+				<li>Sistemas de alta definición</li>
+				<li>Transporte de vídeo IP</li>
+			</ul>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Cadena de Cámaras</h2>
+			<p>Las cámaras de televisión profesionales suelen estar conectadas a una cadena de cámaras completa.</p>
+			<p>Esta cadena puede incluir el cabezal de la cámara, el objetivo, la unidad de control de la cámara (CCU), los sistemas de fibra óptica y los equipos de monitorización.</p>
+			<p>La cadena de cámaras permite el control centralizado y la coincidencia de imágenes entre varias cámaras.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Sistemas CCU</h2>
+			<p>La unidad de control de cámara (CCU) permite a los ingenieros y operadores controlar de forma remota las cámaras de transmisión profesionales.</p>
+			<p>Las unidades de control de cámara (CCU) se utilizan habitualmente en estudios de televisión, producciones deportivas y eventos en directo.</p>
+			<p>Proporcionan acceso a la exposición, el color y los ajustes operativos.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Sombreado</h2>
+			<p>El sombreado es el proceso de igualar las imágenes capturadas por varias cámaras para garantizar una apariencia uniforme.</p>
+			<p>Los operadores de sombreado ajustan el balance de color, la exposición y los niveles de señal durante las producciones en directo.</p>
+			<p>Este proceso es fundamental en entornos de televisión multicámara.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Exposición</h2>
+			<p>La exposición determina cuán brillante u oscura se ve una imagen.</p>
+			<p>Una exposición correcta garantiza que los detalles de la imagen permanezcan visibles tanto en las zonas iluminadas como en las sombras.</p>
+			<p>Los operarios profesionales supervisan continuamente los niveles de exposición durante la producción.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Control del Iris</h2>
+			<p>El iris controla la cantidad de luz que entra en el cristalino.</p>
+			<p>Al abrir el iris aumenta el brillo de la imagen.</p>
+			<p>Al cerrar el iris se reduce el brillo de la imagen.</p>
+			<p>Los operadores de televisión ajustan con frecuencia el diafragma cuando cambian las condiciones de iluminación.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Ganancia</h2>
+			<p>La ganancia aumenta electrónicamente el nivel de la señal de vídeo.</p>
+			<p>Se suele utilizar cuando se requiere mayor luminosidad en condiciones de poca luz.</p>
+			<p>Una ganancia excesiva puede aumentar el ruido de la imagen.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Velocidad de Obturación</h2>
+			<p>La velocidad de obturación (Shutter speed) controla el tiempo que el sensor de imagen está expuesto a la luz.</p>
+			<p>Las velocidades de obturación rápidas congelan el movimiento.</p>
+			<p>Las velocidades de obturación lentas aumentan el desenfoque por movimiento.</p>
+			<p>Los ajustes adecuados del obturador dependen del tipo de producción.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Balance de Blancos</h2>
+			<p>El balance de blancos compensa las diferentes condiciones de iluminación y temperaturas de color.</p>
+			<p>Un balance de blancos adecuado garantiza que los objetos blancos aparezcan con un aspecto neutro.</p>
+			<p>Una configuración incorrecta puede producir dominantes de color no deseadas.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Balance de Negros</h2>
+			<p>El balance de negros calibra el sensor de la cámara en condiciones de poca luz.</p>
+			<p>Este proceso ayuda a mantener niveles de negro precisos y reduce los artefactos de la imagen.</p>
+			<p>Las cámaras profesionales suelen realizar el balance de negros de forma automática o manual.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Filtros ND</h2>
+			<p>Los filtros de densidad neutra (ND) reducen la cantidad de luz que entra en la cámara sin afectar al color.</p>
+			<p>Permiten a los operadores mantener la exposición y la profundidad de campo deseadas en entornos luminosos.</p>
+			<p>Los filtros ND son una característica estándar en muchas cámaras profesionales.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Monitores de Forma de Onda</h2>
+			<p>Un monitor de forma de onda muestra información sobre el brillo del vídeo.</p>
+			<p>Ayuda a los operadores a evaluar con precisión los niveles de exposición y de señal.</p>
+			<p>Los monitores de forma de onda son herramientas esenciales en los entornos de radiodifusión profesional.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Vectorscopios</h2>
+			<p>Un vectorscopio muestra información de color dentro de una señal de vídeo.</p>
+			<p>Se utiliza para evaluar el balance de color, la saturación y la precisión de la señal.</p>
+			<p>Los ingenieros de radiodifusión y los coloristas suelen utilizar vectorscopios.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Monitoreo de Señales</h2>
+			<p>Las producciones profesionales requieren una monitorización continua de la calidad de la imagen.</p>
+			<p>Los ingenieros utilizan instrumentos técnicos para verificar la exposición, el color, la sincronización y la calidad de la transmisión.</p>
+			<p>Un control preciso ayuda a prevenir problemas técnicos durante la producción.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h2>Aplicaciones Prácticas</h2>
+			<p>El control de la señal de vídeo es esencial en estudios de televisión, unidades móviles, producciones deportivas, conciertos, conferencias, plataformas de streaming e instalaciones de radiodifusión.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-info">
+			<h3>⚠️ Error Común</h3>
+			<p>Muchos principiantes se basan únicamente en la pantalla de la cámara en lugar de utilizar monitores de forma de onda y vectorscopios para evaluar la calidad de la imagen de forma objetiva.</p>
+		</div>
+
+		<div class="tecnicoav-tutorial-content-lesson-nav">
+			<a href="05_imagesensors_es.html">← Anterior</a>
+			<a href="07_videoediting_es.html">Siguiente →</a>
+		</div>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>
