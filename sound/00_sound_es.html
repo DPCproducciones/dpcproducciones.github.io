@@ -5,12 +5,11 @@
 <meta name="author" content="DPCproducciones">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>DPCproducciones - TécnicoAV | Tecnología Audiovisual - Sonido</title>
-
-<meta name="description" content="DPCproducciones TécnicoAV. Documentación técnica audiovisual profesional, ingeniería de sonido.">
-<meta name="keywords" content="DPCproducciones TécnicoAV técnico audiovisual sonido formación técnica">
+<title>Tecnología Audiovisual: Sonido | DPCproducciones TécnicoAV</title>
+<meta name="description" content="Explora tutoriales y documentación técnica sobre ingeniería de sonido profesional que abarcan acústica, sistemas de audio, micrófonos, altavoces, consolas de mezclas, procesamiento de señales y redes de audio digital.">
+<meta name="keywords" content="Técnico audiovisual sonido formación técnica audio">
 <meta name="robots" content="index, follow">
-
+<meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://dpcproducciones.github.io/sound/00_sound_es.html">
 
 <!-- Hreflang -->
@@ -19,8 +18,8 @@
 <link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/sound/00_sound.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="DPCproducciones | TécnicoAV - Sonido">
-<meta property="og:description" content="Documentación técnica audiovisual y recursos de formación profesional, sonido.">
+<meta property="og:title" content="Tecnología Audiovisual: Sonido | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Descubre los principios de la ingeniería de sonido y las tecnologías de audio profesional, incluyendo acústica, micrófonos, altavoces, consolas de mezclas, procesamiento de señales y redes de audio digital.">
 <meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,25 +30,145 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DPCproducciones | TécnicoAV - Sonido">
-<meta name="twitter:description" content="Documentación técnica audiovisual y recursos de formación profesional, sonido.">
+<meta name="twitter:title" content="Tecnología Audiovisual: Sonido | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Professional sound technology resources covering acoustics, audio equipment, sound systems, mixing, signal processing and digital audio networks.">
 <meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 
 <link rel="icon" href="../img/favicon.jpg">
 
 <link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
 <style type="text/css">
-#TecnicoAV_LogoCircle {
- width:100%;
- max-width:150px;
- border-radius:50%;
- box-shadow:0 5px 20px rgba(0,0,0,0.4);
+/* TECNICOAV SOUND HERO */
+.tecnicoav-sound-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 50px;
+	padding: 10px 20px 10px;
+	background:
+		linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.75)),
+		url('../img/TecnicoAV_DPC_Sound.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 0 0 20px 20px;
+	overflow: hidden;
 }
-#TecnicoAV_Logo {
- width:100%;
- max-width:200px;
- border-radius:5px;
- box-shadow:0 5px 20px rgba(0,0,0,0.4);
+.tecnicoav-sound-hero-content {
+	max-width: 700px;
+}
+.tecnicoav-sound-hero-content h1 {
+	margin: 20px;
+	font-size: 38px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 5px #2196F3,
+		 0 0 10px #2196F3,
+		 0 0 20px #2196F3,
+		 0 0 40px rgba(33,150,243,0.65);
+}
+.tecnicoav-sound-hero-content p {
+	line-height: 1.8;
+	color: #ddd;
+}
+
+#TecnicoAV_LogoCircle {
+	width: 220px;
+	border-radius: 50%;
+	box-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 12px rgba(33,150,243,0.65);
+	transition: transform 0.2s;
+}
+#TecnicoAV_LogoCircle:hover {
+	transform: translateY(-3px);
+}
+
+/* TECNICOAV SOUND GRID */
+.tecnicoav-sound-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+	justify-content: center;
+	align-items: stretch;
+	gap: 25px;
+	width: 100%;
+	padding: 40px 20px 45px;
+	background-image:
+		linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+		url('../img/TecnicoAV_Tutorial_Background.jpg');
+	background-size: 100% 100%, 100% auto;
+	background-position: center, center top;
+	background-repeat: no-repeat, repeat-y;
+	border-radius: 20px;
+	overflow: hidden;
+}
+
+/* TECNICOAV SOUND CARDS */
+.tecnicoav-sound-card {
+	position: relative;
+	width: 100%;
+	padding: 20px;
+	background: rgba(35,31,32,0.6);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+	border: 1px solid rgba(100,165,230,0.3);
+	border-top: 4px solid #2196F3;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+	overflow: hidden;
+	transition:
+		transform 0.25s ease,
+		border-color 0.25s ease,
+		box-shadow 0.25s ease;
+}
+.tecnicoav-sound-card:hover {
+	transform: translateY(-5px);
+	border-color: rgba(75,165,255,0.7);
+	border-top-color: #2196F3;
+	box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 16px rgba(33,150,243,0.15);
+}
+.tecnicoav-sound-card h2 {
+	margin: 5px 0 12px;
+	font-size: 20px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 12px rgba(33,150,243,0.65);
+}
+.tecnicoav-sound-card p {
+	line-height: 1.5;
+	color: #ddd;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+	.tecnicoav-sound-hero {
+		gap: 0;
+	}
+	.tecnicoav-sound-hero-content {
+		display: none;
+	}
+	#TecnicoAV_LogoCircle {
+		width: 190px;
+	}
+	.tecnicoav-sound-grid {
+		grid-template-columns: minmax(0, 350px);
+		gap: 20px;
+		padding: 30px 15px 35px;
+	}
 }
 </style>
 </head>
@@ -69,34 +188,43 @@
 				<span style="float:right;">✕</span>
 			</button>
 		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="../video/00_video_es.html">Índice de Vídeo</a>
+			<a href="../video/01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="../video/02_colortheory_es.html">Teoría del Color</a>
+			<a href="../video/03_photography_es.html">Fotografía</a>
+			<a href="../video/04_optics_es.html">Óptica y Lentes</a>
+			<a href="../video/05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="../video/06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="../video/07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="../video/08_videoconnectors_es.html">Conectores</a>
+			<a href="../video/09_television_es.html">Televisión</a>
+			<a href="../video/10_streaming_es.html">Vídeo Streaming</a>
+			<a href="../video/11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="../video/12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="../video/13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="../video/14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
 		<button class="accordion">🔊 SONIDO</button>
 		<div class="panel">
 			<a href="00_sound_es.html">Índice de Sonido</a>
-			<a href="01_physicsofsound_es.html">Física del sonido</a>
-			<a href="02_humanear_es.html">Oído humano</a>
+			<a href="01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="02_humanear_es.html">Oído Humano</a>
 			<a href="03_microphones_es.html">Micrófonos</a>
 			<a href="04_audioconnectors_es.html">Conectores</a>
-			<a href="05_mixingconsoles_es.html">Mesas de mezclas</a>
+			<a href="05_mixingconsoles_es.html">Mesas de Mezclas</a>
 			<a href="06_loudspeakers_es.html">Altavoces</a>
 			<a href="07_acoustics_es.html">Acústica</a>
-			<a href="08_digitalaudio_es.html">Audio digital</a>
+			<a href="08_digitalaudio_es.html">Audio Digital</a>
 			<a href="09_equalization_es.html">Ecualización</a>
 			<a href="10_dynamicsprocessing_es.html">Dinámica</a>
-			<a href="11_audioeffects_es.html">Efectos de audio</a>
+			<a href="11_audioeffects_es.html">Efectos de Audio</a>
 			<a href="12_wirelesssystems_es.html">Inalámbricos</a>
-			<a href="13_livesound_es.html">Sonido directo</a>
-			<a href="14_broadcastaudio_es.html">Sonido para vídeo</a>
-			<a href="15_audionetworking_es.html">Redes de audio</a>
+			<a href="13_livesound_es.html">Sonido Directo</a>
+			<a href="14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="15_audionetworking_es.html">Redes de Audio</a>
 		</div>
-		<button class="accordion">🎥 VÍDEO</button>
-		<div class="panel">
-			<a href="../video/video_es.html">Índice de Vídeo</a>
-		</div>
-		<!-- LIGHTING
-		<button class="accordion">💡 Lighting</button>
-		<div class="panel">
-			<a href="../lighting/lighting_es.html">Lighting Index</a>
-		</div> -->
 	</div><!--/techSidebar-->
 
 	<div class="lang">
@@ -106,139 +234,138 @@
 	</div><!--/lang-->
 
 	<header>
-		<h1 class="seo-title">DPCproducciones TécnicoAV | Formación técnica audiovisual - Sonido</h1>
-		<a href="../index_es.html"><img src="../img/DPCproducciones_Logo.png" alt="DPCproducciones logo" width="220px"></a>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
 		<nav>
 			<a href="../index_es.html">Inicio</a>
 			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
 			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
 			<a href="../privacy_es.html">Privacidad</a>
 			<a href="../contact_es.html">Contacto</a>
 		</nav>
 	</header>
 
 	<main>
+	<section class="tecnicoav-sound-hero">
 		<div class="breadcrumbs">
-			<a href="../index_es.html">Inicio</a> >
 			<a href="../tecnicoav_es.html">TécnicoAV</a> >
 			<span>Sonido</span>
+			<p><br><img id="TecnicoAV_LogoCircle" src="../img/TecnicoAV_LogoCircle.jpg" alt="DPCproducciones TecnicoAV logo"></p>
 		</div>
 		
-		<p><img id="TecnicoAV_LogoCircle" src="../img/TecnicoAV_LogoCircle.jpg" alt="DPCproducciones TecnicoAV logo"></p>
-		<h2>SONIDO</h2>
-		<p>Aprende tecnología de sonido profesional desde los fundamentos físicos hasta sistemas avanzados de audio digital, mezcla, acústica y procesamiento profesional.</p>
-		<br>
-		<h3>Temario</h3>
-		<div class="grid">
-			
-			<div class="card">
-				<h4>🔊 Física del sonido</h4>
-				<p>Cómo se propaga el sonido, las ondas sonoras, frecuencia, amplitud y longitud de onda.</p>
-				<p><a class="button tecnicoav" href="01_physicsofsound_es.html">Ver tema</a></p>
-			</div><!--/card-->
-			
-			<div class="card">
-				<h4>👂 El oído humano</h4>
-				<p>Cómo percibimos el sonido, el rango auditivo humano y la percepción de frecuencias.</p>
-				<p><a class="button tecnicoav" href="02_humanear_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🎤 Micrófonos</h4>
-				<p>Tipos de micrófonos, patrones polares, captación de sonido y aplicaciones profesionales.</p>
-				<p><a class="button tecnicoav" href="03_microphones_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🔌 Conectores</h4>
-				<p>Conexiones XLR, Jack, RCA, patch panels, señal balanceada y routing profesional.</p>
-				<p><a class="button tecnicoav" href="04_audioconnectors_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🎚️ Mesas de mezclas</h4>
-				<p>Funcionamiento de mezcladores analógicos y digitales, buses, auxiliares y flujo de señal.</p>
-				<p><a class="button tecnicoav" href="05_mixingconsoles_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>📢 Altavoces</h4>
-				<p>Reproducción del sonido, tipos de altavoces, subwoofers y cobertura acústica.</p>
-				<p><a class="button tecnicoav" href="06_loudspeakers_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🏛️ Acústica</h4>
-				<p>Reflexiones, reverberación, tratamiento acústico del sonido en salas.</p>
-				<p><a class="button tecnicoav" href="07_acoustics_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>💻 Audio digital</h4>
-				<p>Muestreo, profundidad de bits, conversión A/D, interfaces digitales y audio moderno.</p>
-				<p><a class="button tecnicoav" href="08_digitalaudio_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🎛️ Ecualización</h4>
-				<p>Frecuencias, filtros, ecualizadores gráficos y paramétricos en sistemas AV.</p>
-				<p><a class="button tecnicoav" href="09_equalization_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>📈 Dinámica</h4>
-				<p>Compresores, limitadores, puertas de ruido y control profesional de dinámica de audio.</p>
-				<p><a class="button tecnicoav" href="10_dynamicsprocessing_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>🎶 Efectos de audio</h4>
-				<p>Reverb, delay, chorus, flanger y efectos creativos usados en producción y directo.</p>
-				<p><a class="button tecnicoav" href="11_audioeffects_es.html">Ver tema</a></p>
-			</div>
-
-			<div class="card">
-				<h4>📡 Inalámbricos</h4>
-				<p>Micrófonos wireless, gestión RF, antenas y coordinación de frecuencias profesionales.</p>
-				<p><a class="button tecnicoav" href="12_wirelesssystems_es.html">Ver tema</a></p>
-			</div><!--/card-->
-
-			<div class="card">
-				<h4>🎭 Sonido en directo</h4>
-				<p>Configuración de conciertos, monitores, FOH, line arrays y operación en eventos reales.</p>
-				<p><a class="button tecnicoav" href="13_livesound_es.html">Ver tema</a></p>
-			</div><!--/card-->
-
-			<div class="card">
-				<h4>🎬 Sonido para vídeo</h4>
-				<p>Audio para televisión, streaming, cine y sistemas de producción audiovisual profesional.</p>
-				<p><a class="button tecnicoav" href="14_broadcastaudio_es.html">Ver tema</a></p>
-			</div><!--/card-->
-
-			<div class="card">
-				<h4>🌐 Redes de audio</h4>
-				<p>Redes de audio digital modernas, sistemas Dante, AVB y AoIP para audio en tiempo real.</p>
-				<p><a class="button tecnicoav" href="15_audionetworking_es.html">Ver tema</a></p>
-			</div><!--/card-->
-
-		</div><!--/grid-->
-
-		<br><p><img id="TecnicoAV_Logo" src="../img/TecnicoAV_Logo.jpg" alt="DPCproducciones TecnicoAV"></p>
-
-		<hr class="hr">
-		<div class="donate-box">
-			<h3>☕ Apoya este proyecto</h3>
-			<p>Si estos recursos te han sido útiles, considera la posibilidad de apoyar el desarrollo futuro y los tutoriales gratuitos.</p>
-			<p><a class="donate-button" href="https://paypal.me/DPCproducciones" target="_blank" rel="noopener noreferrer">
-				<img id="Paypal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAq1BMVEX///+FlMQAAIMAAIc1TqKyuthve7QAHo4AKZEAJ5AAI49jdLNFWKUACIqTn8n4+fwAJI0AIozq7PQAZdAAeOcAcd8AP7Xf5fLHzuQAgPAAjv8Aiv9j0P/r+P+jrdEAFIwAjP9/ibwAOaAAhv9BtP9czP+56P8AR7Aqov9gzf+M2f8AWcUwp/8Yedggnf9Uxf+q4v9Qr+hj0/+M2v9Uaa4YTKfV8f8wc746jtEyKvaVAAAA2klEQVR4AcTQRRYCMRAA0cBYJ7jbuOMu9z8ZESQ0jzV/W9Em/1SpGoppfUfbAYkyo0awOoOnRhO1FlCAdkcxUOwavPX60mA4+ozjBo+TqTJzPaLzAwCYTENp6rotPUYO0PjRktTNcvRYWqg4K+fzbKFHh0J7OZ1xyWqOYssAYOtys9mstq6IO/RYZ39wubmQ6c+1AqBsO1fQRtLkEQ7PlB2J7uQAO4vocosL+WAyYFcRvVarhScbGEb15s4zl2DciFvM5+gyjZuhV+oyvvPyo3kZ9zPm3H3USq4AAckc4OeYq5wAAAAASUVORK5CYII=" alt="Paypal logo">
-				<br>Donación con PayPal</a></p>
-			<br><p>Este proyecto se desarrolla y mantiene de forma independiente. Tu contribución ayuda a la creación de más recursos audiovisuales gratis.</p>
+		<div class="tecnicoav-sound-hero-content">
+			<h1>🔊 Tecnología de Sonido</h1>
+			<p>Aprende tecnología de sonido profesional, desde los principios físicos de las ondas sonoras y la acústica hasta sistemas de audio avanzados, consolas de mezclas, procesamiento de señales y sonido digital.</p>
+			<p>Estudia un programa estructurado que abarca micrófonos, altavoces, equipos de audio, refuerzo sonoro, grabación, mezcla y modernas redes de audio digital.</p>
 		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-sound-grid">
+		<div class="tecnicoav-sound-card">
+			<h2>📢 Física del Sonido</h2>
+			<p>Cómo se propaga el sonido, las ondas sonoras, frecuencia, amplitud y longitud de onda.</p>
+			<p><a class="button blue" href="01_physicsofsound_es.html">📢 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>👂 El Oído Humano</h2>
+			<p>Cómo percibimos el sonido, el rango auditivo humano y la percepción de frecuencias.</p>
+			<p><a class="button blue" href="02_humanear_es.html">👂 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎤 Micrófonos</h2>
+			<p>Tipos de micrófonos, patrones polares, captación de sonido y aplicaciones profesionales.</p>
+			<p><a class="button blue" href="03_microphones_es.html">🎤 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🔌 Conectores</h2>
+			<p>Conexiones XLR, Jack, RCA, patch panels, señal balanceada y routing profesional.</p>
+			<p><a class="button blue" href="04_audioconnectors_es.html">🔌 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎚️ Mesas de Mezclas</h2>
+			<p>Funcionamiento de mezcladores analógicos y digitales, buses, auxiliares y flujo de señal.</p>
+			<p><a class="button blue" href="05_mixingconsoles_es.html">🎚️ Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🔊 Altavoces</h2>
+			<p>Reproducción del sonido, tipos de altavoces, subwoofers y cobertura acústica.</p>
+			<p><a class="button blue" href="06_loudspeakers_es.html">🔊 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🏛️ Acústica</h2>
+			<p>Reflexiones, reverberación, tratamiento acústico del sonido en salas.</p>
+			<p><a class="button blue" href="07_acoustics_es.html">🏛️ Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>💻 Audio Digital</h2>
+			<p>Muestreo, profundidad de bits, conversión A/D, interfaces digitales y audio moderno.</p>
+			<p><a class="button blue" href="08_digitalaudio_es.html">💻 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎛️ Ecualización</h2>
+			<p>Frecuencias, filtros, ecualizadores gráficos y paramétricos en sistemas AV.</p>
+			<p><a class="button blue" href="09_equalization_es.html">🎛️ Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>📈 Dinámica</h2>
+			<p>Compresores, limitadores, puertas de ruido y control profesional de dinámica de audio.</p>
+			<p><a class="button blue" href="10_dynamicsprocessing_es.html">📈 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎶 Efectos de Audio</h2>
+			<p>Reverb, delay, chorus, flanger y efectos creativos usados en producción y directo.</p>
+			<p><a class="button blue" href="11_audioeffects_es.html">🎶 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>📡 Inalámbricos</h2>
+			<p>Micrófonos inalámbricos, gestión RF, antenas y coordinación de frecuencias profesionales.</p>
+			<p><a class="button blue" href="12_wirelesssystems_es.html">📡 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎭 Sonido Directo</h2>
+			<p>Configuración de conciertos, monitores, FOH, line arrays y operación en eventos reales.</p>
+			<p><a class="button blue" href="13_livesound_es.html">🎭 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🎥 Sonido para Vídeo</h2>
+			<p>Audio para televisión, streaming, cine y sistemas de producción audiovisual profesional.</p>
+			<p><a class="button blue" href="14_broadcastaudio_es.html">🎥 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-sound-card">
+			<h2>🌐 Redes de Audio</h2>
+			<p>Redes de audio digital modernas, sistemas Dante, AVB y AoIP para audio en tiempo real.</p>
+			<p><a class="button blue" href="15_audionetworking_es.html">🌐 Ver tema</a></p>
+		</div>
+	</section>
+	
+	<br><hr width="60%"><br>
+	<section class="donate-box">
+		<h2>☕ Apoya este proyecto</h2>
+		<p>Si estos recursos te han sido útiles, considera apoyar el futuro desarrollo y la creación de tutoriales gratuitos.</p>
+		<br><p><a class="donate-button" href="https://paypal.me/DPCproducciones" target="_blank" rel="noopener noreferrer">
+			<img id="Paypal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAq1BMVEX///+FlMQAAIMAAIc1TqKyuthve7QAHo4AKZEAJ5AAI49jdLNFWKUACIqTn8n4+fwAJI0AIozq7PQAZdAAeOcAcd8AP7Xf5fLHzuQAgPAAjv8Aiv9j0P/r+P+jrdEAFIwAjP9/ibwAOaAAhv9BtP9czP+56P8AR7Aqov9gzf+M2f8AWcUwp/8Yedggnf9Uxf+q4v9Qr+hj0/+M2v9Uaa4YTKfV8f8wc746jtEyKvaVAAAA2klEQVR4AcTQRRYCMRAA0cBYJ7jbuOMu9z8ZESQ0jzV/W9Em/1SpGoppfUfbAYkyo0awOoOnRhO1FlCAdkcxUOwavPX60mA4+ozjBo+TqTJzPaLzAwCYTENp6rotPUYO0PjRktTNcvRYWqg4K+fzbKFHh0J7OZ1xyWqOYssAYOtys9mstq6IO/RYZ39wubmQ6c+1AqBsO1fQRtLkEQ7PlB2J7uQAO4vocosL+WAyYFcRvVarhScbGEb15s4zl2DciFvM5+gyjZuhV+oyvvPyo3kZ9zPm3H3USq4AAckc4OeYq5wAAAAASUVORK5CYII=" alt="Paypal logo">
+			<br>Donación con PayPal</a></p>
+		<br><p>Este proyecto se desarrolla y mantiene de forma independiente. Tu contribución ayuda a crear más recursos audiovisuales gratuitos.</p>
+	</section><br>
 	</main>
 </div><!--/container-->
 
 	<!-- Back to Top -->
-	<a href="#top" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<a href="#" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
 	<div id="ProgressBar"></div>
 
 <footer>
@@ -271,7 +398,7 @@ openBtn.addEventListener("click", () => {
 });
 
 /* CLOSE MENU */
-function closeSidebar(){
+function closeSidebar() {
 	sidebar.classList.remove("open");
 	overlay.classList.remove("open");
 	openBtn.style.visibility = "visible";
@@ -284,21 +411,41 @@ overlay.addEventListener("click", closeSidebar);
 /* ACCORDION */
 const accordions = document.querySelectorAll(".accordion");
 accordions.forEach(acc => {
-	acc.addEventListener("click", function(){
+	acc.addEventListener("click", function() {
 		accordions.forEach(other => {
-			if(other !== this){
+			if (other !== this) {
 				other.classList.remove("active");
 				other.nextElementSibling.style.maxHeight = null;
 			}
 		});
 		this.classList.toggle("active");
 		const panel = this.nextElementSibling;
-		if(panel.style.maxHeight){
+		if (panel.style.maxHeight) {
 			panel.style.maxHeight = null;
-		}else{
+		} else {
 			panel.style.maxHeight = panel.scrollHeight + "px";
 		}
 	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
 });
 </script>
 </body>
