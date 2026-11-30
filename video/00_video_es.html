@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="DPCproducciones">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tecnología Audiovisual: Vídeo | DPCproducciones TécnicoAV</title>
+<meta name="description" content="DPCproducciones TecnicoAV. Documentación técnica audiovisual profesional sobre sistemas de vídeo, cámaras, óptica y tecnologías visuales.">
+<meta name="keywords" content="Vídeo, cámaras, óptica, señal de vídeo, ingeniería audiovisual, formación técnica audiovisual">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://dpcproducciones.github.io/video/00_video_es.html">
+
+<!-- Hreflang -->
+<link rel="alternate" hreflang="en" href="https://dpcproducciones.github.io/video/00_video.html">
+<link rel="alternate" hreflang="es" href="https://dpcproducciones.github.io/video/00_video_es.html">
+<link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/video/00_video.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Tecnología Audiovisual: Vídeo | DPCproducciones TécnicoAV">
+<meta property="og:description" content="Documentación técnica audiovisual y recursos profesionales de ingeniería de vídeo.">
+<meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dpcproducciones.github.io/video/00_video_es.html">
+<meta property="og:locale" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tecnología Audiovisual: Vídeo | DPCproducciones TécnicoAV">
+<meta name="twitter:description" content="Documentación técnica audiovisual y recursos profesionales de ingeniería de vídeo.">
+<meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
+
+<link rel="icon" href="../img/favicon.jpg">
+
+<link rel="stylesheet" href="../css/dpcproduccionesgithub.css">
+<style type="text/css">
+/* TECNICOAV VIDEO HERO */
+.tecnicoav-video-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 50px;
+	padding: 10px 20px 10px;
+	background:
+		linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.75)),
+		url('../img/TecnicoAV_DPC_Video.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 0 0 20px 20px;
+	overflow: hidden;
+}
+.tecnicoav-video-hero-content {
+	max-width: 700px;
+}
+.tecnicoav-video-hero-content h1 {
+	margin: 20px;
+	font-size: 38px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 5px #2196F3,
+		 0 0 10px #2196F3,
+		 0 0 20px #2196F3,
+		 0 0 40px rgba(33,150,243,0.65);
+}
+.tecnicoav-video-hero-content p {
+	line-height: 1.8;
+	color: #ddd;
+}
+
+#TecnicoAV_LogoCircle {
+	width: 220px;
+	border-radius: 50%;
+	box-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 12px rgba(33,150,243,0.65);
+	transition: transform 0.2s;
+}
+#TecnicoAV_LogoCircle:hover {
+	transform: translateY(-3px);
+}
+
+/* TECNICOAV VIDEO GRID */
+.tecnicoav-video-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+	justify-content: center;
+	align-items: stretch;
+	gap: 25px;
+	width: 100%;
+	padding: 40px 20px 45px;
+	background-image:
+		linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+		url('../img/TecnicoAV_Tutorial_Background.jpg');
+	background-size: 100% 100%, 100% auto;
+	background-position: center, center top;
+	background-repeat: no-repeat, repeat-y;
+	border-radius: 20px;
+	overflow: hidden;
+}
+
+/* TECNICOAV VIDEO CARDS */
+.tecnicoav-video-card {
+	position: relative;
+	width: 100%;
+	padding: 20px;
+	background: rgba(35,31,32,0.6);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+	border: 1px solid rgba(100,165,230,0.3);
+	border-top: 4px solid #2196F3;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+	overflow: hidden;
+	transition:
+		transform 0.25s ease,
+		border-color 0.25s ease,
+		box-shadow 0.25s ease;
+}
+.tecnicoav-video-card:hover {
+	transform: translateY(-5px);
+	border-color: rgba(75,165,255,0.7);
+	border-top-color: #2196F3;
+	box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 16px rgba(33,150,243,0.15);
+}
+.tecnicoav-video-card h2 {
+	margin: 5px 0 12px;
+	font-size: 20px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 12px rgba(33,150,243,0.65);
+}
+.tecnicoav-video-card p {
+	line-height: 1.5;
+	color: #ddd;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+	.tecnicoav-video-hero {
+		gap: 0;
+	}
+	.tecnicoav-video-hero-content {
+		display: none;
+	}
+	#TecnicoAV_LogoCircle {
+		width: 190px;
+	}
+	.tecnicoav-video-grid {
+		grid-template-columns: minmax(0, 350px);
+		gap: 20px;
+		padding: 30px 15px 35px;
+	}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+	<div class="menu">
+		<button id="openTechMenu" class="">☰</button>
+	</div><!--/menu-->
+	<!-- OVERLAY -->
+	<div id="techOverlay" class="tech-overlay"></div>
+	<!-- SIDEBAR -->
+	<div id="techSidebar" class="tech-sidebar">
+		<div class="tech-sidebar-header">
+			<button id="closeTechMenu" class="close-sidebar">
+				<span>Menú Técnico</span>
+				<span style="float:right;">✕</span>
+			</button>
+		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="00_video_es.html">Índice de Vídeo</a>
+			<a href="01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="02_colortheory_es.html">Teoría del Color</a>
+			<a href="03_photography_es.html">Fotografía</a>
+			<a href="04_optics_es.html">Óptica y Lentes</a>
+			<a href="05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="08_videoconnectors_es.html">Conectores</a>
+			<a href="09_television_es.html">Televisión</a>
+			<a href="10_streaming_es.html">Vídeo Streaming</a>
+			<a href="11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="12_ledscreens_es.html">Proyectores y Pantallas</a>
+			<a href="13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
+		<button class="accordion">🔊 SONIDO</button>
+		<div class="panel">
+			<a href="../sound/00_sound_es.html">Índice de Sonido</a>
+			<a href="../sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="../sound/02_humanear_es.html">Oído Humano</a>
+			<a href="../sound/03_microphones_es.html">Micrófonos</a>
+			<a href="../sound/04_audioconnectors_es.html">Conectores</a>
+			<a href="../sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
+			<a href="../sound/06_loudspeakers_es.html">Altavoces</a>
+			<a href="../sound/07_acoustics_es.html">Acústica</a>
+			<a href="../sound/08_digitalaudio_es.html">Audio Digital</a>
+			<a href="../sound/09_equalization_es.html">Ecualización</a>
+			<a href="../sound/10_dynamicsprocessing_es.html">Dinámica</a>
+			<a href="../sound/11_audioeffects_es.html">Efectos de Audio</a>
+			<a href="../sound/12_wirelesssystems_es.html">Inalámbricos</a>
+			<a href="../sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="../sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="../sound/15_audionetworking_es.html">Redes de Audio</a>
+		</div>
+	</div><!--/techSidebar-->
+
+	<div class="lang">
+		<a href="00_video.html">🇬🇧 EN</a>
+		<br>
+		<a href="#" style="color:#777;">🇪🇸 ES</a>
+	</div><!--/lang-->
+
+	<header>
+		<a href="../index_es.html"><img src="../img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
+		<nav>
+			<a href="../index_es.html">Inicio</a>
+			<a href="../tecnicoav_es.html" style="color:#777;">TécnicoAV</a>
+			<a href="../apps_es.html">Apps</a>
+			<a href="../design_es.html">Diseños</a>
+			<a href="../privacy_es.html">Privacidad</a>
+			<a href="../contact_es.html">Contacto</a>
+		</nav>
+	</header>
+
+	<main>
+	<section class="tecnicoav-video-hero">
+		<div class="breadcrumbs">
+			<a href="../tecnicoav_es.html">TécnicoAV</a> >
+			<span>Vídeo</span>
+			<p><br><img id="TecnicoAV_LogoCircle" src="../img/TecnicoAV_LogoCircle.jpg" alt="DPCproducciones TécnicoAV logo"></p>
+		</div>
+		
+		<div class="tecnicoav-video-hero-content">
+			<h1>🎥 Tecnología de Vídeo</h1>
+			<p>Aprende tecnología de vídeo profesional, desde los fundamentos de la formación de la imagen y la luz hasta sistemas de cámara avanzados, señales de vídeo, radiodifusión, producción digital y procesamiento de imágenes.</p>
+			<p>Descubre un programa estructurado que abarca cámaras y óptica, ciencia del color, producción de video, sistemas de transmisión profesional y flujos de trabajo digitales.</p><br>
+		</div>
+	</section>
+	<br>
+	<section class="tecnicoav-video-grid">
+		<div class="tecnicoav-video-card">
+			<h2>💡 Física de la Luz</h2>
+			<p>Naturaleza de la luz, espectro electromagnético, reflexión, refracción, medición de la luz.</p>
+			<p><a class="button blue" href="01_physicsoflight_es.html">💡 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🎨 Teoría del Color</h2>
+			<p>Percepción del color, RGB, color aditivo y sustractivo, balance de blancos y espacios de color.</p>
+			<p><a class="button blue" href="02_colortheory_es.html">🎨 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>📷 Fotografía</h2>
+			<p>La cámara oscura, la evolución de la fotografía, el cine y el desarrollo de los medios audiovisuales.</p>
+			<p><a class="button blue" href="03_photography_es.html">📷 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🔭 Óptica y Lentes</h2>
+			<p>Distancia focal, apertura, profundidad de campo, diseño de lentes y sistemas ópticos.</p>
+			<p><a class="button blue" href="04_optics_es.html">🔭 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>📸 Sensores de Imagen</h2>
+			<p>Tecnología CCD y CMOS, píxeles, tamaños de sensor, formatos de vídeo, velocidades de fotogramas y adquisición de imágenes.</p>
+			<p><a class="button blue" href="05_imagesensors_es.html">📸 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>📺 Señal de Vídeo y Cámara</h2>
+			<p>Señales de televisión, sistemas CCU, sombreado, exposición, ganancia, iris, balance de blancos y ajuste de imagen.</p>
+			<p><a class="button blue" href="06_videosignal_es.html">📺 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>✂️ Edición de Vídeo y Postproducción</h2>
+			<p>Software de edición, flujos de trabajo, códecs, sistemas de grabación, gráficos y postproducción de contenido.</p>
+			<p><a class="button blue" href="07_videoediting_es.html">✂️ Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🔌 Conectores de Vídeo</h2>
+			<p>SDI, HDMI, DisplayPort, fibra óptica, sincronización y transmisión de señales profesionales.</p>
+			<p><a class="button blue" href="08_videoconnectors_es.html">🔌 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>📡 Teledifusión</h2>
+			<p>Cámaras profesionales, estudios de televisión, unidades móviles de transmisión, intercomunicadores, sistemas de señalización y flujos de trabajo de transmisión.</p>
+			<p><a class="button blue" href="09_television_es.html">📡 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🌐 Transmisión de Vídeo IP</h2>
+			<p>Plataformas de streaming, codificación de vídeo, mezcladores, NDI, SMPTE 2110 y producción remota.</p>
+			<p><a class="button blue" href="10_streaming_es.html">🌐 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>💡 Iluminación de Escenarios</h2>
+			<p>Diseño de iluminación, exposición, luminarias, control de color, iluminación teatral y producciones en vivo.</p>
+			<p><a class="button blue" href="11_stagelighting_es.html">💡 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🟦 Pantallas LED y Proyectores</h2>
+			<p>Pantallas LED, sistemas de proyección, videomapping, tecnologías de pantallas y pantallas de gran formato.</p>
+			<p><a class="button blue" href="12_ledscreens_es.html">🟦 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🧠 Producción Virtual</h2>
+			<p>Escenarios virtuales, estudios XR, pantalla verde, renderizado en tiempo real y entornos de producción modernos.</p>
+			<p><a class="button blue" href="13_virtualproduction_es.html">🧠 Ver tema</a></p>
+		</div>
+		
+		<div class="tecnicoav-video-card">
+			<h2>🎬 Lenguaje Audiovisual</h2>
+			<p>Composición de planos, lenguaje cinematográfico, encuadre, narrativa visual y comunicación audiovisual.</p>
+			<p><a class="button blue" href="14_visualstorytelling_es.html">🎬 Ver tema</a></p>
+		</div>
+	</section><!--/grid-->
+
+	<br><hr width="60%"><br>
+	<section class="donate-box">
+		<h2>☕ Apoya este proyecto</h2>
+		<p>Si estos recursos te han sido útiles, considera apoyar el futuro desarrollo y la creación de tutoriales gratuitos.</p>
+		<br><p><a class="donate-button" href="https://paypal.me/DPCproducciones" target="_blank" rel="noopener noreferrer">
+			<img id="Paypal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAq1BMVEX///+FlMQAAIMAAIc1TqKyuthve7QAHo4AKZEAJ5AAI49jdLNFWKUACIqTn8n4+fwAJI0AIozq7PQAZdAAeOcAcd8AP7Xf5fLHzuQAgPAAjv8Aiv9j0P/r+P+jrdEAFIwAjP9/ibwAOaAAhv9BtP9czP+56P8AR7Aqov9gzf+M2f8AWcUwp/8Yedggnf9Uxf+q4v9Qr+hj0/+M2v9Uaa4YTKfV8f8wc746jtEyKvaVAAAA2klEQVR4AcTQRRYCMRAA0cBYJ7jbuOMu9z8ZESQ0jzV/W9Em/1SpGoppfUfbAYkyo0awOoOnRhO1FlCAdkcxUOwavPX60mA4+ozjBo+TqTJzPaLzAwCYTENp6rotPUYO0PjRktTNcvRYWqg4K+fzbKFHh0J7OZ1xyWqOYssAYOtys9mstq6IO/RYZ39wubmQ6c+1AqBsO1fQRtLkEQ7PlB2J7uQAO4vocosL+WAyYFcRvVarhScbGEb15s4zl2DciFvM5+gyjZuhV+oyvvPyo3kZ9zPm3H3USq4AAckc4OeYq5wAAAAASUVORK5CYII=" alt="Paypal logo">
+			<br>Donación con PayPal</a></p>
+		<br><p>Este proyecto se desarrolla y mantiene de forma independiente. Tu contribución ayuda a crear más recursos audiovisuales gratuitos.</p>
+	</section><br>
+	</main>
+</div><!--/container-->
+
+	<!-- Back to Top -->
+	<a href="#top" id="BackTopPage" class="back-to-top"><img src="../img/BackTopPage.png" width="100%"></a>
+	<div id="ProgressBar"></div>
+
+<footer>
+	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
+	<a href="../privacy_es.html">Privacidad</a> | <a href="../contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+</footer>
+
+<script type="text/javascript">
+document.querySelector(".back-to-top").style.display = "none";
+window.addEventListener("scroll",function(){
+	let alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+	let porcentaje = Math.round((window.scrollY / alturaTotal) * 100);
+	document.getElementById("ProgressBar").style.background = `linear-gradient(to right, #bdbdbd ${porcentaje}%, transparent ${porcentaje}%)`;
+	if(window.scrollY > 250){document.querySelector(".back-to-top").style.display = "block";
+	}else{document.querySelector(".back-to-top").style.display = "none";}
+});
+
+
+/* ELEMENTS */
+const sidebar = document.getElementById("techSidebar");
+const overlay = document.getElementById("techOverlay");
+const openBtn = document.getElementById("openTechMenu");
+const closeBtn = document.getElementById("closeTechMenu");
+
+/* OPEN MENU */
+openBtn.addEventListener("click", () => {
+	sidebar.classList.add("open");
+	overlay.classList.add("open");
+	openBtn.style.visibility = "hidden";
+});
+
+/* CLOSE MENU */
+function closeSidebar() {
+	sidebar.classList.remove("open");
+	overlay.classList.remove("open");
+	openBtn.style.visibility = "visible";
+}
+
+/* CLOSE EVENTS */
+closeBtn.addEventListener("click", closeSidebar);
+overlay.addEventListener("click", closeSidebar);
+
+/* ACCORDION */
+const accordions = document.querySelectorAll(".accordion");
+accordions.forEach(acc => {
+	acc.addEventListener("click", function() {
+		accordions.forEach(other => {
+			if (other !== this) {
+				other.classList.remove("active");
+				other.nextElementSibling.style.maxHeight = null;
+			}
+		});
+		this.classList.toggle("active");
+		const panel = this.nextElementSibling;
+		if (panel.style.maxHeight) {
+			panel.style.maxHeight = null;
+		} else {
+			panel.style.maxHeight = panel.scrollHeight + "px";
+		}
+	});
+});
+
+/* AUTOMATIC CURRENT PAGE DETECTION */
+const currentPath = window.location.pathname.replace(/\/+$/, "");
+const menuLinks = document.querySelectorAll(".panel a");
+menuLinks.forEach(link => {
+	const linkPath = new URL(link.getAttribute("href"), document.baseURI).pathname.replace(/\/+$/, "");
+	if (linkPath === currentPath) {
+		/* Highlight current lesson */
+		link.classList.add("current-page");
+		/* Open corresponding accordion */
+		const panel = link.closest(".panel");
+		if (panel) {
+			const accordion = panel.previousElementSibling;
+			if (accordion && accordion.classList.contains("accordion")) {
+				accordion.classList.add("active");
+				panel.style.maxHeight = panel.scrollHeight + "px";
+			}
+		}
+	}
+});
+</script>
+</body>
+</html>
