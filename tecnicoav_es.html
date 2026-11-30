@@ -5,12 +5,11 @@
 <meta name="author" content="DPCproducciones">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>DPCproducciones - TécnicoAV | Tecnología Audiovisual</title>
-
-<meta name="description" content="TécnicoAV de DPCproducciones. Documentación técnica audiovisual profesional, ingeniería de sonido, iluminación, sistemas de radiodifusión, QLab, eventos en directo, mantenimiento audiovisual y recursos de formación técnica.">
-<meta name="keywords" content="TécnicoAV técnico audiovisual sonido iluminación transmisión QLab AV mantenimiento eventos en vivo formación técnica">
+<title>DPCproducciones TécnicoAV | Tecnología y Formación Audiovisual</title>
+<meta name="description" content="TécnicoAV de DPCproducciones ofrece recursos de formación técnica audiovisual profesional, con tutoriales y documentación sobre vídeo, sonido, iluminación, sistemas de difusión, eventos en directo y mantenimiento de equipos audiovisuales.">
+<meta name="keywords" content="TécnicoAV técnico audiovisual, vídeo, sonido, iluminación, imagen, audio, mantenimiento audiovisual, eventos en directo, formación técnica">
 <meta name="robots" content="index, follow">
-
+<meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://dpcproducciones.github.io/tecnicoav_es.html">
 
 <!-- Hreflang -->
@@ -19,8 +18,8 @@
 <link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/tecnicoav.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="DPCproducciones | TécnicoAV">
-<meta property="og:description" content="Documentación técnica audiovisual y recursos de formación profesional.">
+<meta property="og:title" content="DPCproducciones TécnicoAV | Tecnología y Formación Audiovisual">
+<meta property="og:description" content="Explora tutoriales audiovisuales profesionales gratuitos y documentación técnica de vídeo, sonido, iluminación, sistemas de difusión, eventos en directo y tecnología audiovisual.">
 <meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,129 +30,157 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DPCproducciones | TécnicoAV">
-<meta name="twitter:description" content="Documentación técnica audiovisual y recursos de formación profesional.">
+<meta name="twitter:title" content="DPCproducciones TécnicoAV | Tecnología y Formación Audiovisual">
+<meta name="twitter:description" content="Tutoriales gratuitos de formación profesional audiovisual y documentación técnica de vídeo, sonido, iluminación, sistemas de difusión y producción en directo.">
 <meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 
 <link rel="icon" href="img/favicon.jpg">
 
 <link rel="stylesheet" href="css/dpcproduccionesgithub.css">
 <style type="text/css">
-#TecnicoAV_LogoCircle{
- width:220px;
- border-radius:50%;
- transition:0.2s;
-}
-#TecnicoAV_LogoCircle:hover{
- transform:translateY(-3px);
-}
-#TecnicoAV_Logo {
- width:210px;
- padding:5px;
- transition:0.2s;
- border:1px solid rgba(255,255,255,0.5);
- border-radius:5px;
-}
-
-
 /* TECNICOAV HERO */
-.tecnicoav-hero-section{
-	padding:20px 20px 10px 20px;
-	border-radius:0 0 20px 20px;
-	display:flex;
-	flex-wrap:wrap;
-	align-items:center;
-	justify-content:center;
-	gap:50px;
-	background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.6)),
-		url('img/DPCproducciones_naranja.jpg');
-	background-size:cover; background-position:center;
-	color:white;
-	border-radius:0 0 20px 20px;
-	overflow:hidden;
+.tecnicoav-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 50px;
+	padding: 20px 20px 10px;
+	background:
+		linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+		url('img/TecnicoAV_Hero.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 0 0 20px 20px;
+	overflow: hidden;
 }
-.tecnicoav-content{
-	max-width:700px;
+.tecnicoav-content {
+	max-width: 700px;
 }
-.tecnicoav-content h3{
-	font-size:38px;
-	margin:20px;
+.tecnicoav-content h1 {
+	margin: 20px;
+	font-size: 38px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #2196F3,
+		0 0 7px #2196F3,
+		0 0 14px #2196F3,
+		0 0 22px rgba(33,150,243,0.65);
 }
-.tecnicoav-content p{
-	font-size:18px;
-	line-height:1.8;
-	color:#ddd;
-}
-/* MOBILE */
-@media(max-width:768px){
-	.tecnicoav-hero-section{
-		gap:0px;
-	}
-	.tecnicoav-content{
-		text-align:center;
-	}
-	.tecnicoav-content h3{
-		font-size:30px;
-	}
-	
-	#TecnicoAV_LogoCircle{
-		width:190px;
-	}
+.tecnicoav-content p {
+	line-height: 1.7;
+	color: #ddd;
 }
 
+#TecnicoAV_LogoCircle {
+	width: 220px;
+	border-radius: 50%;
+	box-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 14px rgba(33,150,243,0.65);
+	transition: transform 0.2s;
+}
+#TecnicoAV_LogoCircle:hover {
+	transform: translateY(-3px);
+}
 
-.tecnicoav-grid{
-	display:grid;
-	grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-	gap:20px;
-	width:100%;
+/* TECNICOAV GRID */
+.tecnicoav-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 25px;
+	box-sizing: border-box;
+	width: 100%;
+	padding: 45px 25px;
+	background:
+		linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+		url('img/TecnicoAV_Background.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 20px;
+	overflow: hidden;
 }
-.tecnicoav-card{
- position:relative;
- overflow:hidden;
- background: white;
- border-radius: 10px;
- border-top:4px solid #aaa;
- padding: 0px 20px 30px 20px;
- transition: 0.2s;
+
+/* TECNICOAV CARDS */
+.tecnicoav-card {
+	position: relative;
+	padding: 20px;
+	background: rgba(35,31,32,0.48);
+	border: 1px solid rgba(100,165,230,0.3);
+	border-top: 4px solid #2196F3;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+	overflow: hidden;
+	transition:
+		transform 0.25s ease,
+		border-color 0.25s ease,
+		box-shadow 0.25s ease;
 }
-.tecnicoav-card:hover{
- transform:translateY(-5px);
+.tecnicoav-card:hover {
+	transform: translateY(-5px);
+	border-color: rgba(75,165,255,0.7);
+	border-top-color: #2196F3;
+	box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 16px rgba(33,150,243,0.15);
 }
-.tecnicoav-card::before{
- content:"";
- position:absolute;
- top:0;
- left:0;
- width:100%;
- height:6px;
- background:rgba(200,200,200,0.25);
-}
-.tecnicoav-card h4{
- font-size:20px;
+.tecnicoav-card h2 {
+	margin-top: 8px;
+	font-size: 22px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #2196F3,
+		 0 0 7px #2196F3,
+		 0 0 14px rgba(33,150,243,0.65);
 }
 .tecnicoav-card p {
- line-height:1.5;
- color: #666;
- font-size: 14px;
+	line-height: 1.5;
+	color: #ddd;
 }
 
-
-/* CATEGORY COLORS */
-.sound{
-	border-top-color:#2196F3;
-}
-.video{
-	border-top-color:#FFC107;
-}
-.lighting{
-	border-top-color:#F44336;
-}
-.network{
-	border-top-color:#9C27B0;
-}
-.apps{
-	border-top-color:#3DDC84;
+/* MOBILE */
+@media (max-width: 768px) {
+	/* HERO */
+	.tecnicoav-hero {
+		gap: 0;
+		background:
+			linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+			url('img/TecnicoAV_Hero_.jpg');
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		}
+	.tecnicoav-content h1 {
+		font-size: 30px;
+	}
+	#TecnicoAV_LogoCircle {
+		width: 180px;
+	}
+	.tecnicoav-grid {
+		grid-template-columns: 1fr;
+		gap: 20px;
+		padding: 30px 15px;
+		background:
+		linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+		url('img/TecnicoAV_Background_.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	}
+	.tecnicoav-card h2 {
+		font-size: 20px;
+	}
 }
 </style>
 </head>
@@ -173,34 +200,43 @@
 				<span style="float:right;">✕</span>
 			</button>
 		</div>
+		<button class="accordion">🎥 VÍDEO</button>
+		<div class="panel">
+			<a href="video/00_video_es.html">Índice de Vídeo</a>
+			<a href="video/01_physicsoflight_es.html">Física de la Luz</a>
+			<a href="video/02_colortheory_es.html">Teoría del Color</a>
+			<a href="video/03_photography_es.html">Fotografía</a>
+			<a href="video/04_optics_es.html">Óptica y Lentes</a>
+			<a href="video/05_imagesensors_es.html">Sensores de Imagen</a>
+			<a href="video/06_videosignal_es.html">Señal de Vídeo</a>
+			<a href="video/07_videoediting_es.html">Edición de Vídeo</a>
+			<a href="video/08_videoconnectors_es.html">Conectores</a>
+			<a href="video/09_television_es.html">Televisión</a>
+			<a href="video/10_streaming_es.html">Vídeo Streaming</a>
+			<a href="video/11_stagelighting_es.html">Iluminación Escénica</a>
+			<a href="video/12_ledscreens_es.html">Pantallas y Proyectores</a>
+			<a href="video/13_virtualproduction_es.html">Producción Virtual</a>
+			<a href="video/14_visualstorytelling_es.html">Lenguaje Audiovisual</a>
+		</div>
 		<button class="accordion">🔊 SONIDO</button>
 		<div class="panel">
 			<a href="sound/00_sound_es.html">Índice de Sonido</a>
-			<a href="sound/01_physicsofsound_es.html">Física del sonido</a>
-			<a href="sound/02_humanear_es.html">Oído humano</a>
+			<a href="sound/01_physicsofsound_es.html">Física del Sonido</a>
+			<a href="sound/02_humanear_es.html">Oído Humano</a>
 			<a href="sound/03_microphones_es.html">Micrófonos</a>
 			<a href="sound/04_audioconnectors_es.html">Conectores</a>
-			<a href="sound/05_mixingconsoles_es.html">Mesas de mezclas</a>
+			<a href="sound/05_mixingconsoles_es.html">Mesas de Mezclas</a>
 			<a href="sound/06_loudspeakers_es.html">Altavoces</a>
 			<a href="sound/07_acoustics_es.html">Acústica</a>
-			<a href="sound/08_digitalaudio_es.html">Audio digital</a>
+			<a href="sound/08_digitalaudio_es.html">Audio Digital</a>
 			<a href="sound/09_equalization_es.html">Ecualización</a>
 			<a href="sound/10_dynamicsprocessing_es.html">Dinámica</a>
-			<a href="sound/11_audioeffects_es.html">Efectos de audio</a>
+			<a href="sound/11_audioeffects_es.html">Efectos de Audio</a>
 			<a href="sound/12_wirelesssystems_es.html">Inalámbricos</a>
-			<a href="sound/13_livesound_es.html">Sonido directo</a>
-			<a href="sound/14_broadcastaudio_es.html">Sonido para vídeo</a>
-			<a href="sound/15_audionetworking_es.html">Redes de audio</a>
+			<a href="sound/13_livesound_es.html">Sonido Directo</a>
+			<a href="sound/14_broadcastaudio_es.html">Sonido para Vídeo</a>
+			<a href="sound/15_audionetworking_es.html">Redes de Audio</a>
 		</div>
-		<button class="accordion">🎥 VÍDEO</button>
-		<div class="panel">
-			<a href="video/video_es.html">Índice de Vídeo</a>
-		</div>
-		<!-- LIGHTING
-		<button class="accordion">💡 Lighting</button>
-		<div class="panel">
-			<a href="../lighting/lighting_es.html">Lighting Index</a>
-		</div> -->
 	</div><!--/techSidebar-->
 
 	<div class="lang">
@@ -210,52 +246,50 @@
 	</div><!--/lang-->
 
 	<header>
-		<h1 class="seo-title">DPCproducciones TécnicoAV | Formación técnica audiovisual, imagen sonido iluminación, radiodifusión y sistemas audiovisuales</h1>
-		<a href="index_es.html"><img src="img/DPCproducciones_Logo.png" alt="DPCproducciones logo" width="220px"></a>
+		<a href="index_es.html"><img src="img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
 		<nav>
 			<a href="index_es.html">Inicio</a>
 			<a href="#" style="color:#777;">TécnicoAV</a>
 			<a href="apps_es.html">Apps</a>
+			<a href="design_es.html">Diseños</a>
 			<a href="privacy_es.html">Privacidad</a>
 			<a href="contact_es.html">Contacto</a>
 		</nav>
 	</header>
 
 	<main>
-	<!-- TECNICOAV FEATURE -->
-	<section class="tecnicoav-hero-section">
+	<section class="tecnicoav-hero">
 		<p><img id="TecnicoAV_LogoCircle" src="img/TecnicoAV_LogoCircle.jpg" alt="DPCproducciones TecnicoAV logo"></p>
 		<div class="tecnicoav-content">
-			<h3>🎬 TécnicoAV - Tecnología Audiovisual Profesional</h3>
-			<p>TécnicoAV es la división técnica audiovisual de DPCproducciones, centrada en sistemas de audio, vídeo, iluminación, y formación audiovisual.</p>
-			<p>TécnicoAV ofrece estos tutoriales audiovisuales profesionales y documentación técnica para estudiantes de imagen y sonido, trabajadores de eventos multimedia, y personal de producciones audiovisuales.</p><br>
+			<h1>🎬 TécnicoAV - Tecnología Audiovisual Profesional</h1>
+			<p>TécnicoAV es la división técnica audiovisual de DPCproducciones, centrada en sistemas de audio, vídeo e iluminación, y en la formación audiovisual.</p>
+			<p>TécnicoAV ofrece estos tutoriales audiovisuales profesionales y documentación técnica de forma gratuita para estudiantes de audio y vídeo, trabajadores de eventos multimedia y personal de producciones audiovisuales.</p><br>
 		</div>
-	</section><br><br>
-	
-	<div class="tecnicoav-grid">
-		<div class="tecnicoav-card sound">
-			<h4>🔊 SONIDO</h4>
-			<p>Tutoriales profesionales y documentación técnica sobre ingeniería de sonido, sistemas de audio, micrófonos, mesas de mezclas, altavoces, monitores, ecualización, redes, grabación, sonido en directo y flujos de trabajo para producciones multimedia.</p>
-			<p><a class="button tecnicoav" href="sound/00_sound_es.html">SOUND</a></p>
-		</div><!--/card-->
+	</section>
+	<br>
+	<section class="tecnicoav-grid">
+		<div class="tecnicoav-card">
+			<h2>🎥 VÍDEO</h2>
+			<p>Documentación audiovisual profesional sobre cámaras, objetivos, sistemas de vídeo, grabación, transmisión (streaming), tecnologías de radiodifusión, enrutamiento de vídeo, control de calidad y formatos de imagen, así como flujos de trabajo en estudios de televisión y emisiones.</p>
+			<p><a class="button blue" href="video/00_video_es.html">📹 VÍDEO</a></p>
+		</div>
 		
-		<div class="tecnicoav-card video">
-			<h4>🎥 VÍDEO</h4>
-			<p>Documentación audiovisual profesional sobre cámaras, ópticas, sistemas de vídeo, grabación, streaming, tecnologías broadcast, enrutamiento de vídeo, control de calidad y formatos de imagen, flujos de trabajo en estudios de televisión y retransmisiones.</p>
-			<br><p style="font-size:18px;"><b>Sección en construcción</b></p>
-		</div><!--/card-->
-	</div><!--/grid-->
-	<hr class="hr">
-	<div class="donate-box">
-		<h3>☕ Apoya este proyecto</h3>
-		<p>Si estos recursos te han sido útiles, considera la posibilidad de apoyar el desarrollo futuro y los tutoriales gratuitos.</p>
-		<p><a class="donate-button" href="https://paypal.me/DPCproducciones" target="_blank" rel="noopener noreferrer">
+		<div class="tecnicoav-card">
+			<h2>🔊 SONIDO</h2>
+			<p>Tutoriales profesionales y documentación técnica sobre ingeniería de sonido, sistemas de audio, micrófonos, mesas de mezclas, altavoces, ecualización, redes, grabación, sonido en directo y flujos de trabajo para producciones multimedia.</p>
+			<p><a class="button blue" href="sound/00_sound_es.html">🎧 SONIDO</a></p>
+		</div>
+	</section>
+	
+	<br><hr width="60%"><br>
+	<section class="donate-box">
+		<h2>☕ Apoya este proyecto</h2>
+		<p>Si estos recursos te han sido útiles, considera apoyar el futuro desarrollo y la creación de tutoriales gratuitos.</p>
+		<br><p><a class="donate-button" href="https://paypal.me/DPCproducciones" target="_blank" rel="noopener noreferrer">
 			<img id="Paypal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAq1BMVEX///+FlMQAAIMAAIc1TqKyuthve7QAHo4AKZEAJ5AAI49jdLNFWKUACIqTn8n4+fwAJI0AIozq7PQAZdAAeOcAcd8AP7Xf5fLHzuQAgPAAjv8Aiv9j0P/r+P+jrdEAFIwAjP9/ibwAOaAAhv9BtP9czP+56P8AR7Aqov9gzf+M2f8AWcUwp/8Yedggnf9Uxf+q4v9Qr+hj0/+M2v9Uaa4YTKfV8f8wc746jtEyKvaVAAAA2klEQVR4AcTQRRYCMRAA0cBYJ7jbuOMu9z8ZESQ0jzV/W9Em/1SpGoppfUfbAYkyo0awOoOnRhO1FlCAdkcxUOwavPX60mA4+ozjBo+TqTJzPaLzAwCYTENp6rotPUYO0PjRktTNcvRYWqg4K+fzbKFHh0J7OZ1xyWqOYssAYOtys9mstq6IO/RYZ39wubmQ6c+1AqBsO1fQRtLkEQ7PlB2J7uQAO4vocosL+WAyYFcRvVarhScbGEb15s4zl2DciFvM5+gyjZuhV+oyvvPyo3kZ9zPm3H3USq4AAckc4OeYq5wAAAAASUVORK5CYII=" alt="Paypal logo">
 			<br>Donación con PayPal</a></p>
-		<br><p>Este proyecto se desarrolla y mantiene de forma independiente. Tu contribución ayuda a la creación de más recursos audiovisuales gratis.</p>
-	</div>
-	<!--<hr width="60%"><br>
-	<p>👉 <a href="https://dpcproducciones.blogspot.com/" target="_blank" rel="noopener noreferrer">Visite nuestra web de noticias en Blogger.</a></p><br>-->
+		<br><p>Este proyecto se desarrolla y mantiene de forma independiente. Tu contribución ayuda a crear más recursos audiovisuales gratuitos.</p>
+	</section><br>
 	</main>
 </div><!--/container-->
 
@@ -265,7 +299,7 @@
 
 <footer>
 	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
-	<a href="privacy_es.html">Política de Privacidad</a> | <a href="contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
+	<a href="privacy_es.html">Privacidad</a> | <a href="contact_es.html">Contacto</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donar</a>
 </footer>
 
 <script type="text/javascript">
