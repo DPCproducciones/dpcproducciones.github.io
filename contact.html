@@ -5,12 +5,11 @@
 <meta name="author" content="DPCproducciones">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>DPCproducciones - TecnicoAV | Contact</title>
-
-<meta name="description" content="Contact DPCproducciones TecnicoAV. Professional audiovisual technology, Android apps, technical support and collaboration inquiries.">
-<meta name="keywords" content="DPCproducciones TecnicoAV contact, audiovisual technology, Android apps.">
+<title>DPCproducciones | Contact & Professional Services</title>
+<meta name="description" content="Contact DPCproducciones in Madrid, Spain, for professional audiovisual services, broadcast technology, technical training, multimedia production, and web or Android development. Remote collaborations available.">
+<meta name="keywords" content="Contact, audiovisual technology, Android apps.">
 <meta name="robots" content="index, follow">
-
+<meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://dpcproducciones.github.io/contact.html">
 
 <!-- Hreflang -->
@@ -19,8 +18,8 @@
 <link rel="alternate" hreflang="x-default" href="https://dpcproducciones.github.io/contact.html">
 
 <!-- Open Graph -->
-<meta property="og:title" content="DPCproducciones TecnicoAV | Contact">
-<meta property="og:description" content="DPCproducciones TecnicoAV contact, audiovisual technology, Android apps.">
+<meta property="og:title" content="DPCproducciones | Contact & Professional Services">
+<meta property="og:description" content="Get in touch with DPCproducciones for audiovisual technology, broadcast services, technical training, multimedia production, and web or Android development. Based in Madrid, Spain, with remote collaboration available.">
 <meta property="og:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,8 +30,8 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DPCproducciones TecnicoAV | Contact">
-<meta name="twitter:description" content="DPCproducciones TecnicoAV contact, audiovisual technology, Android apps.">
+<meta name="twitter:title" content="DPCproducciones | Contact & Professional Services">
+<meta name="twitter:description" content="Contact DPCproducciones for professional audiovisual services, technical training, multimedia production, and web or Android development. Based in Madrid, Spain.">
 <meta name="twitter:image" content="https://dpcproducciones.github.io/img/DPCproducciones_00.jpg">
 
 <link rel="icon" href="img/favicon.jpg">
@@ -40,243 +39,375 @@
 <link rel="stylesheet" href="css/dpcproduccionesgithub.css">
 <style type="text/css">
 /* CONTACT HERO */
-.contact-hero-section{
-	position:relative;
-	width:100%;
-	min-height:550px;
-	padding:20px;
-	background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_global.jpg');
-	background-size:cover; background-position:center;
-	border-radius:0 0 20px 20px;
-	overflow:hidden;
-	color:white;
+.contact-hero {
+	padding: 20px;
+	background:
+		linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+		url('img/Contact_Hero.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 0 0 20px 20px;
+	overflow: hidden;
 }
-.contact-hero-section h2{
-	font-size:48px;
-	line-height:1.3;
+.contact-hero h1 {
+	font-size: 30px;
 }
-.contact-hero-section h3{
-	font-size:40px;
-	line-height:1.3;
+.contact-hero h2 {
+	font-size: 40px;
+	margin: 30px 0 15px;
+	font-size: 40px;
+	line-height: 1.3;
 }
-.contact-hero-section p{
-	font-size:20px;
-	line-height:1.5;
-	margin:auto;
-	padding:5px;
-	color:#ddd;
+.contact-hero h1,
+.contact-hero h2 {
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px #B8D8F5,
+		 0 0 22px rgba(33,150,243,0.55);
 }
-.contact-hero-blur{
-	padding: 10px;
-	display:flex;
-	flex-wrap:wrap;
-	justify-content:center;
-	align-items:center;
-	background:rgba(255,255,255,0.08);
-	backdrop-filter:blur(10px);
-	-webkit-backdrop-filter:blur(10px);
-	border:1px solid rgba(255,255,255,0.1);
-	border-radius:18px;
+.contact-hero h3 {
+	font-size: 24px;
+	line-height: 1.3;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		0 0 3px #B8D8F5,
+		0 0 7px #B8D8F5,
+		0 0 14px rgba(33,150,243,0.55);
 }
-
-/* GRID - CARD */
-.contact-services-section h3{
- font-size:34px;
- margin-bottom:5px;
+.contact-hero p {
+	line-height: 1.5;
+	color: #eee;
 }
-.contact-services-section h4{
- font-size:28px;
- margin-bottom:20px;
+.contact-hero span {
+	line-height: 1.7;
+	color: #eee;
 }
-.contact-grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
- gap:20px;
- width:100%;
+.contact-hero-location {
+	background: rgba(255,255,255,0.1);
+	border:1px solid rgba(255,255,255,0.2);
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
 }
-.contact-card{
- position:relative;
- overflow:hidden;
- background: white;
- border-radius: 10px;
- border-left:5px solid #eee;
- padding: 0px 20px 30px 20px;
- transition: 0.2s;
-}
-.contact-card:hover{
- transform:translateY(-5px);
-}
-.contact-card::before{
- content:"";
- position:absolute;
- top:0;
- left:0;
- width:100%;
- height:6px;
- background:rgba(200,200,200,0.25);
-}
-.contact-card h4{
- font-size:20px;
-}
-.contact-card p {
- line-height:1.5;
- color: #666;
- font-size: 14px;
+/* MOBILE */
+@media(max-width:768px) {
+	/* HERO */
+	.contact-hero{
+		background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+			url('img/Index_Hero_.jpg');
+		background-size:cover; background-position:center;
+		background-repeat:no-repeat;
+	}
+	.contact-hero h1 {
+		font-size: 24px;
+	}
+	.contact-hero h2 {
+		font-size: 28px;
+	}
+	.contact-hero h3 {
+		font-size: 22px;
+	}
+	.contact-hero p {
+		font-size: 16px;
+	}
 }
 
+/* CONTACT EXPERIENCE */
+.contact-experience {
+	padding: 40px 25px 50px;
+	background:
+		linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+		url('img/Index_Services.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 20px;
+	overflow: hidden;
+}
+.contact-experience h2 {
+	margin: 0 0 20px;
+	font-size: 30px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px rgba(33,150,243,0.55);
+}
+.contact-experience h3 {
+	font-size: 24px;
+	margin: 0 0 20px;
+}
+/* CONTACT EXPERIENCE - GRID CARD */
+.contact-experience-grid {
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	justify-content: center;
+	align-items: stretch;
+	gap: 25px;
+	margin: 25px auto 0;
+}
+.contact-experience-card {
+	position: relative;
+	padding: 20px 20px 25px;
+	background: rgba(35,31,32,0.5);
+	border: 1px solid rgba(255,255,255,0.2);
+	border-top: 4px solid #eee;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+	overflow: hidden;
+	transition:
+		transform 0.25s,
+		border-color 0.25s,
+		box-shadow 0.25s;
+}
+.contact-experience-card:hover {
+	transform: translateY(-5px);
+	border-color: rgba(255,255,255,0.7);
+	box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 16px rgba(255,255,255,0.2);
+}
+.contact-experience-card h4 {
+	margin: 5px 0 18px;
+	font-size: 20px;
+	line-height: 1.4;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px rgba(33,150,243,0.55);
+}
+.contact-experience-card p {
+	font-size: 16px;
+	line-height: 1.6;
+	color: #eee;
+}
 /* LISTS */
-.contact-service-list{
-	list-style:none;
-	padding:0;
-	margin-top:20px;
-	text-align:left;
+.contact-experience-card-list {
+	margin-top: 20px;
+	padding: 0;
+	text-align: left;
+	list-style: none;
 }
-.contact-service-list li{
-	padding:8px 0;
-	border-bottom:1px solid #eee;
-	font-size:15px;
-	color:#333;
+.contact-experience-card-list li {
+	padding: 8px 0;
+	border-top: 1px solid rgba(255,255,255,0.1);
+	font-size: 14px;
+	line-height: 1.5;
+	color: #eee;
 }
-
-/* MOBILE */
-@media(max-width:768px){
-	.contact-hero-section{
-		min-height:420px;
-	}
-	.contact-hero-section h2{
-		font-size:34px;
-	}
-	.contact-hero-section h3{
-		font-size:28px;
-	}
-	.contact-hero-section p{
-		font-size:18px;
-	}
-
-	.contact-available-section h3{
-		font-size:28px;
+/* TABLETS */
+@media (max-width: 950px) {
+	.contact-experience-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 }
-
-
-/* CONTACT AVAILABLE SECTION */
-.contact-available-section{
-	margin-top: 60px;
-}
-.contact-available-section h3{
-	font-size:34px;
-}
-.contact-work{
-	background:white;
-	border-top:5px solid #eee;
-	border-radius:12px;
-	padding:25px 30px;
-	margin-bottom:30px;
-	box-shadow:0 5px 18px rgba(0,0,0,0.08);
-}
-.contact-work h4{
-	margin-top:0;
-	font-size:24px;
-	color:#111;
-}
-.contact-work p{
-	font-size:16px;
-	line-height:1.7;
-	color:#555;
-}
-.contact-work.av{
-	border-top:5px solid #2196F3;
-}
-.contact-work.apps{
-	border-top:5px solid #3DDC84;
-}
-.contact-work.network{
-	border-top:5px solid #9C27B0;
-}
-.contact-tags{
-	display:flex;
-	flex-wrap:wrap;
-	gap:15px;
-	justify-content:center;
-	max-width:1100px;
-	margin:auto;
-}
-.contact-tags span{
-	background:white;
-	padding:14px 18px;
-	border-radius:30px;
-	font-size:15px;
-	font-weight:bold;
-	box-shadow:0 4px 12px rgba(0,0,0,0.08);
-	border:1px solid #ddd;
-	transition:0.2s;
-}
-.contact-tags span:hover{
-	transform:translateY(-3px);
-	background:#f7f7f7;
-}
-
-/* FINAL CTA */
-.contact-cta-box{
-	max-width:600px;
-	margin:auto;
-	background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
-		url('img/DPCproducciones_Cine.jpg');
-	background-size:cover; background-position:center;
-	color:white;
-	padding:20px 10px;
-	border-radius:20px;
-	box-shadow:0 10px 30px rgba(0,0,0,0.2);
-}
-.contact-cta-box h3{
-	font-size:34px;
-	margin-bottom:20px;
-}
-.contact-cta-box h4{
-	font-size:24px;
-	margin-bottom:20px;
-}
-.contact-cta-box p{
-	font-size:18px;
-	line-height:1.7;
-	color:#eee;
-}
-
-/* MOBILE */
-@media(max-width:768px){
-	.contact-work{
-		padding:22px;
-	}
-	.contact-work h4{
-		font-size:22px;
-	}
-	.contact-tags span{
-		width:100%;
-		font-size:14px;
-		padding:12px 15px;
-	}
-	.contact-cta-box h3{
-		font-size:28px;
-	}
-}
-
-
 /* CATEGORY COLORS */
-.sound{
-	border-left-color:#2196F3;
+.contact-experience-card.blue {
+	border-top-color: #2196F3;
 }
-.video{
-	border-left-color:#FFC107;
+.contact-experience-card.green {
+	border-top-color: #3DDC84;
 }
-.apps{
-	border-left-color:#3DDC84;
+.contact-experience-card.purple {
+	border-top-color: #9C27B0;
 }
-.network{
-	border-left-color:#9C27B0;
+/* MOBILE */
+@media(max-width:768px) {
+	.contact-experience{
+		background:linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+			url('img/Index_Services_.jpg');
+		background-size:cover; background-position:center;
+		background-repeat:no-repeat;
+	}
+	.contact-experience-grid {
+		grid-template-columns: minmax(0, 350px);
+		justify-content: center;
+	}
+	.contact-experience h2 {
+		font-size: 26px;
+	}
+	.contact-experience-card h4 {
+		font-size: 18px;
+	}
 }
-.lighting{
-	border-left-color:#F44336;
+
+/* CONTACT AVAILABLE */
+.contact-available {
+	padding: 40px 25px 30px;
+	background:
+		linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+		url('img/Contact_Available.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 20px;
+	overflow: hidden;
+}
+.contact-available h3 {
+	margin: 0 0 20px;
+	font-size: 30px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px rgba(33,150,243,0.55);
+}
+.contact-available-work {
+	margin: 0 auto 25px;
+	padding: 25px 30px;
+	background: rgba(30,30,30,0.6);
+	border: 1px solid rgba(255,255,255,0.2);
+	border-top: 4px solid #eee;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+	transition:
+		transform 0.25s,
+		border-color 0.25s,
+		box-shadow 0.25s;
+}
+.contact-available-work:hover {
+	transform: translateY(-5px);
+	border-color: rgba(255,255,255,0.7);
+	box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 16px rgba(255,255,255,0.2);
+}
+.contact-available-work h4 {
+	margin: 0 0 22px;
+	font-size: 22px;
+	line-height: 1.4;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px rgba(33,150,243,0.55);
+}
+/* TAGS */
+.contact-available-work-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: center;
+}
+.contact-available-work-tags span {
+	display: inline-block;
+	padding: 10px 15px;
+	background: rgba(255,255,255,0.1);
+	border: 1px solid rgba(255,255,255,0.2);
+	border-radius: 30px;
+	font-size: 14px;
+	font-weight: bold;
+	line-height: 1.4;
+	box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+	transition:
+		transform 0.2s,
+		background 0.2s,
+		border-color 0.2s;
+}
+.contact-available-work-tags span:hover {
+	transform: translateY(-3px);
+	background: rgba(255,255,255,0.2);
+	border-color: rgba(255,255,255,0.4);
+}
+/* CATEGORY COLORS */
+.contact-available-work.blue {
+	border-top-color: #2196F3;
+}
+.contact-available-work.green {
+	border-top-color: #3DDC84;
+}
+.contact-available-work.purple {
+	border-top-color: #9C27B0;
+}
+/* MOBILE */
+@media(max-width:768px) {
+	.contact-available {
+		background:linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+			url('img/Contact_Available_Icons.jpg');
+		background-size:cover; background-position:center;
+		background-repeat:no-repeat;
+	}
+	.contact-available h3 {
+		font-size: 26px;
+	}
+	.contact-available-work h4 {
+		font-size: 18px;
+	}
+	.contact-available-work-tags span {
+		width: 100%;
+	}
+}
+
+/* CONTACT CTA */
+.contact-cta {
+	padding: 20px;
+	background:
+		linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+		url('img/Contact_Cta.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	border-radius: 20px;
+	overflow: hidden;
+}
+.contact-cta h2 {
+	margin: 5px 0 20px;
+	font-size: 30px;
+	text-shadow:
+		-1px -1px 0 #000,
+		 1px -1px 0 #000,
+		-1px  1px 0 #000,
+		 1px  1px 0 #000,
+		 0 0 3px #B8D8F5,
+		 0 0 7px #B8D8F5,
+		 0 0 14px rgba(33,150,243,0.55);
+}
+.contact-cta h3 {
+	margin: 10px 0 20px;
+	font-size: 22px;
+}
+.contact-cta p {
+	margin: 12px auto;
+	font-size: 16px;
+	line-height: 1.7;
+	color: #eee;
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+	.contact-cta{
+		background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+			url('img/Contact_Cta.jpg');
+		background-size:cover; background-position:center;
+		background-repeat:no-repeat;
+	}
+	.contact-cta h2 {
+		font-size: 26px;
+	}
+	.contact-cta h3 {
+		font-size: 19px;
+	}
+	.contact-cta p {
+		font-size: 15px;
+	}
 }
 </style>
 </head>
@@ -290,43 +421,41 @@
 	</div><!--/lang-->
 
 	<header>
-		<h1 class="seo-title">DPCproducciones TecnicoAV | Contact</h1>
-		<a href="index.html"><img src="img/DPCproducciones_Logo.png" alt="DPCproducciones logo" width="220px"></a>
+		<a href="index.html"><img src="img/DPC_250x80.png" alt="DPCproducciones logo" width="180px"></a>
 		<nav>
 			<a href="index.html">Home</a>
 			<a href="tecnicoav.html">TecnicoAV</a>
 			<a href="apps.html">Apps</a>
+			<a href="design.html">Designs</a>
 			<a href="privacy.html">Privacy</a>
 			<a href="#" style="color:#777;">Contact</a>
 		</nav>
 	</header>
 
 	<main>
-	<!-- HERO CONTACT -->
-	<section class="contact-hero-section">
+	<section class="contact-hero">
+		<h1>Contact DPCproducciones</h1>
 		<h2>Professional Audiovisual Technician<br>Web & Android Developer</h2>
-		<p>Professional audiovisual services, technical training, multimedia production.<br>Web & Android app development, and technical educational projects.</p>
-		<br><p><a class="button contact" href="mailto:info_dpcproducciones@yahoo.com">📩 CONTACT EMAIL</a></p>
+		<p style="font-size:20px;">Professional audiovisual services, technical training, multimedia production.<br>Web & Android app development, and technical educational projects.</p>
+		<br><p><a class="button yellow" href="mailto:info_dpcproducciones@yahoo.com">📩 CONTACT EMAIL</a></p>
 		<h3>Professional Technical Services</h3>
 		<p>DPCproducciones combines audiovisual technology, technical training, multimedia production and software development.</p>
-		<p>Available for work and freelance collaborations, technical support, live events, educational projects and software development.</p><br>
-		<div class="contact-hero-blur">
-			<p>🏠 <b><u>Location:</u></b> Madrid, Spain.<br><span style="font-size:18px">Available for projects in Madrid and nearby areas.</span></p>
-			<p style="font-size:18px">🌎 Remote work available for software development, online training and multimedia projects.</p><br>
+		<p>Available for work and freelance collaborations, technical support, live events, software development and educational projects.</p><br>
+		<div class="contact-hero-location">
+			<br><p>🏠 <b><u>Location:</u></b> Madrid, Spain.<br><span>Available for projects in Madrid and nearby areas.<br>🌎 Remote work available for software development, online training and multimedia projects.</span></p><br>
 		</div>
 	</section>
-
-
-	<!-- SERVICES -->
-	<section class="contact-services-section">
-		<h3>What I Do</h3>
-		<p style="font-size:26px;"><b>Professional Experience</b></p><br>
-		<div class="contact-grid">
+	<br>
+	<!-- EXPERIENCE -->
+	<section class="contact-experience">
+		<h2>What I Do</h2>
+		<h3>Professional Experience</h3>
+		<div class="contact-experience-grid">
 			<!-- AUDIOVISUAL -->
-			<div class="contact-card sound">
+			<div class="contact-experience-card blue">
 				<h4>🎬 Broadcast & Audiovisual Technology</h4>
 				<p>Professional experience in television, live events, audiovisual maintenance and technical broadcast environments.</p>
-				<ul class="contact-service-list">
+				<ul class="contact-experience-card-list">
 					<li>✔ TV studios and mobile units.</li>
 					<li>✔ Live events sound / camera technician.</li>
 					<li>✔ Concerts and live productions.</li>
@@ -342,16 +471,16 @@
 				</ul>
 			</div><!--/card-->
 			<!-- SOFTWARE -->
-			<div class="contact-card apps">
+			<div class="contact-experience-card green">
 				<h4>💻 Software & Multimedia Development</h4>
 				<p>Web page and Android application development, multimedia tools, and educational projects.</p>
-				<ul class="contact-service-list">
+				<ul class="contact-experience-card-list">
 					<li>✔ Google Play Android app developer.</li>
 					<li>✔ Web design, front-end development.</li>
 					<li>✔ HTML, CSS and JavaScript.</li>
 					<li>✔ Java C C++ C# and Android Studio.</li>
 					<li>✔ Photoshop, Premier and After Effects.</li>
-					<li>✔ QLab, Protools, Audacity and audio software.</li>
+					<li>✔ QLab, Pro Tools, Audacity and audio software.</li>
 					<li>✔ Cinema4D, Unity3D and game applications.</li>
 					<li>✔ Educational multimedia platforms.</li>
 					<li>✔ Interactive audiovisual productions.</li>
@@ -359,10 +488,10 @@
 				</ul>
 			</div><!--/card-->
 			<!-- TRAINING -->
-			<div class="contact-card network">
+			<div class="contact-experience-card purple">
 				<h4>🎓 Technical Training & Education</h4>
 				<p>Technical educational content and professional training for audiovisual and software technologies.</p>
-				<ul class="contact-service-list">
+				<ul class="contact-experience-card-list">
 					<li>✔ Certified professional trainer.</li>
 					<li>✔ Audiovisual technology training.</li>
 					<li>✔ Educational technical resources.</li>
@@ -377,11 +506,11 @@
 					<li>✔ Personalized technical guidance.</li>
 				</ul>
 			</div><!--/card-->
-		</div><!--/contact-grid-->
+		</div><!--/contact-experience-grid-->
 		
 		<!--<h3>Professional Experience</h3>
-		<div class="contact-grid">
-			<div class="contact-card">
+		<div class="contact-experience-grid">
+			<div class="contact-experience-card">
 				<h4>📺 Broadcast Television</h4>
 				<p><b>Telemadrid</b> — Technical Electronic Officer</p>
 				<p>Work in television studios, mobile units, radio links, audiovisual maintenance, CCU operation, robotic cameras, live broadcasts and technical broadcast systems.</p>
@@ -389,22 +518,20 @@
 				<p><b>Movistar+</b> — Technical Maintenance</p>
 				<p>Maintenance of professional broadcast systems, AVID editing rooms, EVS servers, ISIS/NEXIS environments, continuity systems and television technical infrastructure.</p>
 			</div>
-			<div class="contact-card">
+			<div class="contact-experience-card">
 				<h4>🎭 Live Events & Multimedia</h4>
 				<p>Experience in live sound, stage lighting, theatre productions, multimedia editing and audiovisual post-production.</p>
 				<p>Work with concerts, conventions, theatre environments and technical audiovisual setups.</p>
 			</div>
 		</div>-->
 	</section>
-
-
+	<br>
 	<!-- AVAILABLE -->
-	<section class="contact-available-section">
+	<section class="contact-available">
 		<h3>Available For</h3>
-		
-		<div class="contact-work av">
+		<div class="contact-available-work blue">
 			<h4>👨‍🎨 Audiovisual Working</h4>
-			<div class="contact-tags">
+			<div class="contact-available-work-tags">
 				<span>🎥 Camera Operator</span>
 				<span>🎧 Sound Technician</span>
 				<span>📸 Photographer</span>
@@ -423,10 +550,9 @@
 				<span>🎬 Audiovisual Equipment</span>
 			</div>
 		</div>
-		
-		<div class="contact-work apps">
+		<div class="contact-available-work green">
 			<h4>👨‍💻 Computer Programming</h4>
-			<div class="contact-tags">
+			<div class="contact-available-work-tags">
 				<span>🌐 Web Designer</span>
 				<span>📱 Android Developer</span>
 				<span>💻 Front-end Developer</span>
@@ -441,10 +567,9 @@
 				<span>🌎 Remote Collaborations</span>
 			</div>
 		</div>
-		
-		<div class="contact-work network">
+		<div class="contact-available-work purple">
 			<h4>👨‍🏫 Technical Training & Education</h4>
-			<div class="contact-tags">
+			<div class="contact-available-work-tags">
 				<span>🎬 AV Technical Trainer</span>
 				<span>🎥 Audiovisual Courses</span>
 				<span>📚 Educational Content Creator</span>
@@ -459,18 +584,15 @@
 			</div>
 		</div>
 	</section>
-
-
+	<br>
 	<!-- CONTACT -->
 	<section class="contact-cta">
-		<div class="contact-cta-box">
-			<h3> Contact</h3>
-			<h4>👨‍💼 Let's Work Together</h4>
-			<p>Available for audiovisual productions, broadcast support, multimedia technical training, Web & Android development.</p>
-			<p>Based in Madrid, Spain.</p>
-			<p><a class="button contact" href="mailto:info_dpcproducciones@yahoo.com">📩 Contact Email</a></p>
-			<p>If you are interested in collaborations, technical services, training or software development, feel free to contact me.</p>
-		</div><br>
+		<h2>Contact</h2>
+		<h3>👨‍💼 Let's Work Together</h3>
+		<p>Available for audiovisual productions, broadcast support, multimedia technical training, Web & Android development.</p>
+		<p>Based in Madrid, Spain.</p>
+		<p><a class="button yellow" href="mailto:info_dpcproducciones@yahoo.com">📩 CONTACT EMAIL</a></p>
+		<p>If you are interested in collaborations, technical services, training or software development, feel free to contact me.</p>
 	</section>
 	<br>
 	</main>
@@ -482,7 +604,7 @@
 
 <footer>
 	<p>Copyright © <script>document.write(new Date().getFullYear());</script> DPCproducciones</p>
-	<a href="privacy.html">Privacy Policy</a> | <a href="contact.html">Contact</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donate</a>
+	<a href="index.html">Home</a> | <a href="privacy.html">Privacy</a> | <a href="https://www.paypal.com/donate/?business=dpcproducciones@yahoo.es" target="_blank" rel="noopener noreferrer">Donate</a>
 </footer>
 
 <script type="text/javascript">
